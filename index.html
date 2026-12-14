@@ -162,6 +162,11 @@ footer{padding:40px 0;text-align:center;color:var(--slate);font-size:.88rem;bord
 .tm img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:2px solid var(--gold-l)}
 .tm blockquote{margin:0;font:italic 500 1.25rem/1.45 var(--serif);color:var(--navy)}
 .tm figcaption{margin-top:auto;font-size:.9rem;font-weight:600;color:var(--gold-t);letter-spacing:.04em}
+.up{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.up li{display:grid;gap:2px;padding:18px 22px 18px 52px;position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);box-shadow:var(--sh)}
+.up li::before{content:"";position:absolute;left:20px;top:24px;width:16px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z' fill='%23AB9461'/%3E%3C/svg%3E") no-repeat center/contain}
+.up b{color:var(--navy);font-weight:600}
+.up span{color:var(--slate);font-size:1rem}
 /* review notes */
 .rv{display:inline;background:#fff3c4;color:#5a4400;border-radius:4px;padding:1px 6px;font:500 .82rem/1.6 var(--sans);font-style:normal;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .ph{background:var(--gold-xl);color:var(--gold-t);border:1px dashed var(--gold);border-radius:6px;padding:0 6px;font-weight:600;white-space:nowrap}
@@ -237,9 +242,28 @@ body.clean .rv{display:none}
       <article class="card"><span class="num">1</span><h3>En coaching-samtale med meg, i gruppe</h3><p>Ta med det som skjer akkurat nå. Et gammelt mønster som er på vei tilbake. En grense som var tydelig i teorien, men blir vanskelig med ett bestemt menneske. Eller at alt går bra, og du vil gjøre det enda tryggere.</p><p>Vi ser på hva som skjer og finner et realistisk neste steg.</p></article>
       <article class="card"><span class="num">2</span><h3>En peer group-samtale med andre medlemmer</h3><p>Jeg leder denne også. Du møter andre som også har gått gjennom kurset. Dere deler hva som fungerer og hva som er vanskelig. Du slipper å forklare hele reisen før du kommer til poenget.</p></article>
       <article class="card"><span class="num">3</span><h3>Fellesskapet</h3><p>Et sted å stille spørsmål, dele og få støtte mellom samtalene. Jeg følger med der selv.</p></article>
-      <article class="card"><span class="num">4</span><h3>Kurset, mens du er medlem</h3><p>Så lenge du er medlem, beholder du tilgangen til Fra stress til ro, med Enneagram-videoene for din type og Ennea, AI-assistenten som er der døgnet rundt. Ikke fordi du skal ta det på nytt, men fordi nye situasjoner dukker opp. Da kan en øvelse du allerede har vært gjennom bli relevant på en helt ny måte.</p></article>
+      <article class="card"><span class="num">4</span><h3>Kurset, mens du er medlem</h3><p>Så lenge du er medlem, har du den nye versjonen av Fra stress til ro. Se hva som er nytt under.</p></article>
     </div>
     <p class="center"><a class="btn" href="#priser">Bli med i Pusterommet</a></p>
+  </div>
+</section>
+
+<!-- UPGRADE -->
+<section>
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">Kurset har fått en oppgradering</p>
+      <h2>Fra stress til ro er bygget helt på nytt</h2>
+      <p>Kurset du får tilgang til i Pusterommet er den nye versjonen av Fra stress til ro, skreddersydd for deg. Det er mer personlig, mer strukturert og med mer støtte rundt deg enn før.</p>
+      <p>Du trenger ikke ta det på nytt. Men når nye situasjoner dukker opp, har du alt dette å hente frem igjen.</p>
+    </div>
+    <ul class="up">
+      <li><b>12 uker med en tydelig vei</b><span>Fra stress, kropp og hvile til selvfølelse, mønstre, grenser og varig endring.</span></li>
+      <li><b>Enneagram-test i starten</b><span>Alt i kurset kan kobles til din type og dine mønstre.</span></li>
+      <li><b>Videoer laget for akkurat din type</b><span>Om dine stressmønstre og hvordan du setter grenser på din måte.</span></li>
+      <li><b>Ennea, døgnet rundt</b><span>En AI-assistent som kan Enneagrammet og kurset, og som svarer deg når du trenger det.</span></li>
+      <li><b>Kartlegging før og etter</b><span>Du ser din egen fremgang, fra dag 1 til dag 90.</span></li>
+    </ul>
   </div>
 </section>
 
@@ -311,7 +335,7 @@ body.clean .rv{display:none}
     <div class="narrow center" style="margin:0 auto">
       <p class="eyebrow">Gave til deg som blir med nå</p>
       <h2>Romjulskalenderen: åtte luker, fem minutter om dagen</h2>
-      <p class="lead">Fra 25. desember til 1. januar åpner du én luke om dagen. Hver luke har en lyttefil på ca. fem minutter og en side du kan skrive ut og fylle ut.</p>
+      <p class="lead">Fra 25. desember til 1. januar: én lyttefil på fem minutter og én side å fylle ut, hver dag.</p>
     </div>
     <div class="doors" role="list" aria-label="De åtte lukene">
       <div class="door" role="listitem"><b>1</b><small>25. des</small></div>
@@ -323,14 +347,8 @@ body.clean .rv{display:none}
       <div class="door" role="listitem"><b>7</b><small>31. des</small></div>
       <div class="door star" role="listitem"><b>★</b><small>1. jan</small></div>
     </div>
-    <div class="steps">
-      <div><span class="d">25. og 26. desember</span><h3>Stopp</h3><p>Pust ut. Hvil uten dårlig samvittighet.</p></div>
-      <div><span class="d">27. til 29. desember</span><h3>Se</h3><p>Se tilbake på 2026. Hva tappet deg, og hva ga deg energi? Hvor dukket mønsteret ditt opp?</p></div>
-      <div><span class="d">30. desember til 1. januar</span><h3>Velg</h3><p>Tre grenser for 2027. Et brev til deg selv. Din plan for neste år.</p></div>
-    </div>
     <div class="narrow center" style="margin:0 auto">
-      <p>Det er en liten måte å gå fra 2026 til 2027 på, uten å måtte prestere noe som helst.</p>
-      <p>Kalenderen får du på e-post når du blir med i Pusterommet innen søndag 20. desember, uansett hvilket medlemskap du velger.</p>
+      <p>Du får den på e-post når du blir med innen søndag 20. desember.</p>
       <a class="btn" href="#priser">Bli med og få kalenderen</a>
     </div>
   </div>
