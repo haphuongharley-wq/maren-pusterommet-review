@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pusterommet · early bird (utkast)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --white:#fff;--snow:#FBFAF7;--frost:#F3F5F9;--line:#E6E9F0;
+  --navy:#142340;--navy-2:#274472;--ink:#1f2a3d;--slate:#56627a;
+  --gold:#AB9461;--gold-t:#74602f;--gold-l:#d8c79c;--gold-xl:#f7f1e3;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --r:20px;--r-sm:12px;--sec:clamp(72px,10vw,128px);
+  --sh:0 1px 2px rgba(20,35,64,.05),0 18px 40px -20px rgba(20,35,64,.22);
+  --ease:cubic-bezier(.2,.7,.2,1)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);font:400 18px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);color:var(--navy);font-weight:600;line-height:1.1;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6.4vw,4.4rem)}
+h2{font-size:clamp(2rem,4.4vw,3rem)}
+h3{font-size:1.6rem}
+p{margin:0 0 1em}
+a{color:var(--navy-2)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:720px}
+.center{text-align:center}
+section{padding:var(--sec) 0;position:relative}
+.eyebrow{display:inline-flex;align-items:flex-start;gap:10px;font:600 .78rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-t);margin-bottom:18px}
+.eyebrow::before{content:"";width:12px;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z' fill='%23AB9461'/%3E%3C/svg%3E") no-repeat center/contain}
+.lead{font-size:1.18rem;color:var(--slate)}
+.star-div{display:block;width:150px;height:16px;margin:0 auto 22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='16' viewBox='0 0 150 16'%3E%3Cpath d='M0 8h60M90 8h60' stroke='%23AB9461' stroke-width='1'/%3E%3Cpath d='M75 1l2 5 5 2-5 2-2 5-2-5-5-2 5-2z' fill='%23AB9461'/%3E%3C/svg%3E") no-repeat center/contain}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;border-radius:999px;background:var(--navy);color:#fff;font:600 1rem/1 var(--sans);text-decoration:none;border:0;cursor:pointer;box-shadow:0 14px 30px -16px rgba(20,35,64,.8);transition:transform .2s var(--ease),background .2s var(--ease),box-shadow .2s var(--ease)}
+.btn::after{content:"";width:12px;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z' fill='%23d8c79c'/%3E%3C/svg%3E") no-repeat center/contain}
+.btn:hover{background:var(--navy-2);transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:transparent;color:var(--navy);border:1.5px solid var(--navy);box-shadow:none}
+.btn.ghost:hover{background:var(--frost)}
+.micro{font-size:.9rem;color:var(--slate);margin-top:14px}
+
+/* top bar + lights */
+.topbar{background:var(--navy);color:#eef1f7;text-align:center;font-size:.92rem;padding:10px 16px}
+.topbar b{color:var(--gold-l);font-weight:600}
+.lights{position:absolute;left:0;right:0;top:0;height:34px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='34' viewBox='0 0 240 34'%3E%3Cpath d='M0 6 Q60 30 120 6 T240 6' fill='none' stroke='%23AB9461' stroke-opacity='.45' stroke-width='1'/%3E%3Cg%3E%3Ccircle cx='30' cy='15' r='3.2' fill='%23d8c79c'/%3E%3Ccircle cx='60' cy='18' r='3.2' fill='%23274472'/%3E%3Ccircle cx='90' cy='15' r='3.2' fill='%23d8c79c'/%3E%3Ccircle cx='150' cy='15' r='3.2' fill='%23d8c79c'/%3E%3Ccircle cx='180' cy='18' r='3.2' fill='%23274472'/%3E%3Ccircle cx='210' cy='15' r='3.2' fill='%23d8c79c'/%3E%3C/g%3E%3C/svg%3E") repeat-x 0 0/240px 34px;animation:glow 2.8s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.65}to{opacity:1}}
+
+/* starfield on white */
+.stars::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'%3E%3Cg fill='%23AB9461'%3E%3Cpath d='M40 30l2 6 6 2-6 2-2 6-2-6-6-2 6-2z' opacity='.5'/%3E%3Cpath d='M190 70l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5z' opacity='.4'/%3E%3Cpath d='M120 180l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z' opacity='.45'/%3E%3Ccircle cx='90' cy='60' r='1.2' opacity='.5'/%3E%3Ccircle cx='160' cy='130' r='1' opacity='.4'/%3E%3Ccircle cx='30' cy='150' r='1.3' opacity='.4'/%3E%3Ccircle cx='230' cy='210' r='1.1' opacity='.4'/%3E%3C/g%3E%3C/svg%3E");background-size:420px 420px;opacity:.55}
+.stars>*{position:relative}
+
+/* hero */
+.hero{overflow:hidden;padding:clamp(72px,9vw,120px) 0 var(--sec);background:linear-gradient(180deg,var(--white) 0%,var(--snow) 100%)}
+.hero-grid{display:grid;gap:48px;align-items:center}
+@media(min-width:940px){.hero-grid{grid-template-columns:1.15fr .85fr;gap:72px}}
+.hero h1 em{font-style:italic;color:var(--navy-2)}
+.hero .sub{font-size:1.2rem;color:var(--ink);max-width:560px}
+.hero .sub2{color:var(--slate);max-width:540px}
+.portrait{position:relative;border-radius:200px 200px var(--r) var(--r);overflow:hidden;aspect-ratio:4/5;box-shadow:var(--sh);border:6px solid #fff;outline:1px solid var(--gold-l)}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.sprig{position:absolute;top:-30px;right:-24px;width:160px;height:108px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='120' viewBox='0 0 180 120' fill='none' stroke='%23AB9461' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M8 100C50 80 100 60 172 18'/%3E%3Cpath d='M30 90l-2 -14M30 90l10 12'/%3E%3Cpath d='M52 80l0 -14M52 80l12 12'/%3E%3Cpath d='M74 70l2 -14M74 70l13 12'/%3E%3Cpath d='M96 60l3 -14M96 60l13 12'/%3E%3Cpath d='M118 50l4 -14M118 50l13 12'/%3E%3Cpath d='M140 38l5 -14M140 38l12 12'/%3E%3Cpath d='M160 26l5 -14M160 26l10 12'/%3E%3Ccircle cx='60' cy='92' r='4' fill='%23274472' stroke='none'/%3E%3Ccircle cx='70' cy='97' r='3.4' fill='%23274472' stroke='none'/%3E%3Ccircle cx='64' cy='101' r='3' fill='%23AB9461' stroke='none'/%3E%3C/svg%3E") no-repeat center/contain;transform:rotate(-4deg);pointer-events:none;z-index:2}
+.fig-wrap{position:relative;max-width:420px;margin:0 auto}
+
+/* lists, cards */
+.two{display:grid;gap:48px}
+@media(min-width:900px){.two{grid-template-columns:1fr 1fr;gap:72px;align-items:start}}
+.ticks{list-style:none;padding:0;margin:0 0 1.2em}
+.ticks li{position:relative;padding-left:28px;margin:.4em 0}
+.ticks li::before{content:"";position:absolute;left:0;top:.55em;width:12px;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z' fill='%23AB9461'/%3E%3C/svg%3E") no-repeat center/contain}
+.cards{display:grid;gap:20px;margin:36px 0}
+@media(min-width:760px){.cards{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;box-shadow:var(--sh)}
+.card .num{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold-xl);color:var(--gold-t);font:600 1.2rem/1 var(--serif);margin-bottom:14px;border:1px solid var(--gold-l)}
+.card h3{margin-bottom:.4em}
+.card p:last-child{margin-bottom:0}
+.band{background:var(--snow);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.quotes{display:grid;gap:14px;margin:32px 0}
+@media(min-width:760px){.quotes{grid-template-columns:1fr 1fr}}
+.quotes blockquote{margin:0;padding:20px 22px;background:#fff;border-left:3px solid var(--gold);border-radius:0 var(--r-sm) var(--r-sm) 0;font:500 1.3rem/1.35 var(--serif);color:var(--navy);font-style:italic}
+.quotes blockquote.wide{grid-column:1/-1;text-align:center;border-left:0;border-top:1px solid var(--gold-l);border-bottom:1px solid var(--gold-l);border-radius:0;background:transparent}
+.month{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,4vw,44px);box-shadow:var(--sh)}
+.month .qs{list-style:none;padding:0;margin:14px 0 22px;display:grid;gap:8px}
+.month .qs li{padding:12px 16px;background:var(--frost);border-radius:var(--r-sm);color:var(--navy);font-weight:500}
+
+/* calendar bonus: navy block */
+.gift{background:var(--navy);color:#e9edf5}
+.gift h2{color:#fff}
+.gift .eyebrow{color:var(--gold-l)}
+.gift .eyebrow::before{filter:brightness(1.4)}
+.gift .lead{color:#c9d2e3}
+.gift .stars::before{opacity:.35}
+.doors{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:34px 0 28px}
+@media(min-width:760px){.doors{grid-template-columns:repeat(8,1fr)}}
+.door{aspect-ratio:3/4;border:1px solid rgba(216,199,156,.45);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:rgba(255,255,255,.04);transition:transform .25s var(--ease),background .25s var(--ease)}
+.door:hover{transform:translateY(-3px);background:rgba(255,255,255,.08)}
+.door b{font:600 1.8rem/1 var(--serif);color:var(--gold-l)}
+.door small{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#aeb9cf}
+.door.star b{font-size:1.5rem}
+.steps{display:grid;gap:16px;margin-bottom:28px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps div{border-top:1px solid rgba(216,199,156,.5);padding-top:14px}
+.steps h3{color:#fff;font-size:1.5rem;margin-bottom:.2em}
+.steps p{color:#c9d2e3;margin:0;font-size:1rem}
+.steps .d{display:block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-l);margin-bottom:6px}
+.gift .btn{background:#fff;color:var(--navy)}
+.gift .btn:hover{background:var(--gold-xl)}
+.gift .btn::after{filter:brightness(.7)}
+
+/* pricing */
+.prices{display:grid;gap:20px;margin:40px 0 24px;align-items:stretch}
+@media(min-width:900px){.prices{grid-template-columns:repeat(3,1fr)}}
+.price{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:32px 28px;box-shadow:var(--sh)}
+.price h3{font-size:1.9rem;margin-bottom:.2em}
+.price .old{color:var(--slate);text-decoration:line-through;text-decoration-color:var(--gold);font-size:1rem}
+.price .new{font:600 1.9rem/1.2 var(--serif);color:var(--navy);margin:4px 0 12px}
+.price .per{font-size:.92rem;color:var(--slate)}
+.price p{font-size:1rem}
+.price .btn{margin-top:auto;width:100%}
+.price.best{border:2px solid var(--gold);background:linear-gradient(180deg,var(--gold-xl),#fff 45%)}
+.price .badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--navy);color:var(--gold-l);font:600 .72rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:8px 14px;border-radius:999px;white-space:nowrap}
+.incl{background:var(--frost);border-radius:var(--r);padding:24px 28px;text-align:left}
+
+/* compare table */
+table{width:100%;border-collapse:collapse;margin:28px 0;font-size:1rem;background:#fff;border-radius:var(--r-sm);overflow:hidden;box-shadow:var(--sh)}
+th,td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--navy);color:#fff;font-weight:600}
+thead th:last-child{color:var(--gold-l)}
+tbody th{color:var(--slate);font-weight:500;width:22%}
+.opts{display:grid;gap:14px}
+.opts div{padding:18px 22px;border:1px solid var(--line);border-radius:var(--r-sm)}
+.opts div:last-child{border-color:var(--gold);background:var(--gold-xl)}
+
+/* faq */
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:64px;padding:12px 0;font:600 1.3rem/1.3 var(--serif);color:var(--navy)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:32px;height:32px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--gold-l);color:var(--gold-t);font:400 1.3rem/1 var(--sans);transition:transform .25s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 20px;margin:0;color:var(--ink)}
+
+/* closing */
+.closing{background:linear-gradient(180deg,var(--snow),var(--white))}
+.sig{font:italic 500 2rem/1 var(--serif);color:var(--navy-2);margin:18px 0 32px}
+footer{padding:40px 0;text-align:center;color:var(--slate);font-size:.88rem;border-top:1px solid var(--line)}
+
+/* review notes */
+.rv{display:inline;background:#fff3c4;color:#5a4400;border-radius:4px;padding:1px 6px;font:500 .82rem/1.6 var(--sans);font-style:normal;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.ph{background:var(--gold-xl);color:var(--gold-t);border:1px dashed var(--gold);border-radius:6px;padding:0 6px;font-weight:600;white-space:nowrap}
+.gift .rv{background:#3b3315;color:#f3e3a6}
+body.clean .rv{display:none}
+.rvbar{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 16px;box-shadow:var(--sh);font-size:.85rem;color:var(--slate)}
+.rvbar button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--navy);background:#fff;color:var(--navy);font:600 .85rem var(--sans);cursor:pointer}
+.rvbar button:hover{background:var(--frost)}
+
+/* entrance */
+@media (prefers-reduced-motion:no-preference){
+  .rise{animation:rise .8s var(--ease) both}
+  .rise.d2{animation-delay:.12s}.rise.d3{animation-delay:.24s}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){.lights{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="rvbar" role="region" aria-label="Utkast">
+  <span>Utkast · gule merknader er til Maren</span>
+  <button type="button" id="rvt" aria-pressed="false">Skjul merknader</button>
+</div>
+
+<div class="topbar">Du hører det først: <b>early bird-pris</b> på Pusterommet frem til <span class="ph">[SLUTTDATO]</span>.</div>
+
+<main>
+
+<!-- HERO -->
+<section class="hero stars">
+  <div class="lights" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow rise">For deg som er ferdig, eller nesten ferdig, med Fra stress til ro</p>
+      <h1 class="rise d2">Du er ferdig. Nå skal det du har lært <em>få møte livet.</em></h1>
+      <p class="sub rise d3">Jeg nevnte Pusterommet i kurset. Nå åpner jeg det for deg først, før alle andre, og du får en early bird-pris og Romjulskalenderen som gave.</p>
+      <p class="sub2">Du skal ikke starte på nytt. Du trenger ikke en ny bunke med ting du skal lære. Pusterommet er et roligere rom rundt tiden etter kurset.</p>
+      <a class="btn" href="#priser">Bli med i Pusterommet</a>
+      <p class="micro">Early bird-prisen gjelder til <span class="ph">[SLUTTDATO]</span>.</p>
+    </div>
+    <div class="fig-wrap">
+      <div class="sprig" aria-hidden="true"></div>
+      <figure class="portrait" style="margin:0"><img src="https://haphuongharley-wq.github.io/maren-bw-2026-review/pages/img/maren-vinter.jpg" alt="Maren Kvalvaag-Toven ute i vinterlandskap" width="840" height="1050" fetchpriority="high"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSITION -->
+<section>
+  <div class="wrap narrow">
+    <span class="star-div" aria-hidden="true"></span>
+    <h2 class="center">Du har bygget en grunnmur. Nå begynner den å bli testet i hverdagen.</h2>
+    <ul class="ticks">
+      <li>Kanskje du kjenner kroppen tidligere enn før.</li>
+      <li>Kanskje du forstår hvorfor noen situasjoner setter i gang så mye i deg.</li>
+      <li>Kanskje noen grenser har blitt tydeligere.</li>
+    </ul>
+    <p><strong>Det er ekte endring.</strong></p>
+    <p>Men kurset har en slutt. Det har ikke livet. Plutselig er det ingen neste uke som sier «nå skal du se på dette».</p>
+    <p>Jobben blir travlere. En relasjon utfordrer deg. Det kommer en periode med mye press. Og midt i det skal det du har lært bli mer enn kunnskap. Det skal bli erfaring.</p>
+    <p>Jeg vil ikke at du skal sitte alene med den delen. Ikke fordi noe er galt. Men fordi det er lettere å ta vare på det du har bygget når du har litt struktur rundt deg, mens ting fortsatt går bra.</p>
+    <p class="center" style="margin-top:32px"><a class="btn" href="#priser">Bli med i Pusterommet</a></p>
+  </div>
+</section>
+
+<!-- WHAT IT IS -->
+<section class="band stars">
+  <div class="wrap">
+    <div class="narrow center" style="margin:0 auto">
+      <p class="eyebrow">Hva Pusterommet er</p>
+      <h2>En lett struktur for tiden etter kurset</h2>
+      <p class="lead">Det er ikke et nytt kurs. Det er ingen ny modulrekke, ingen lekser og ingen plan som sier hvor du burde være. Du tar med det som faktisk skjer i livet ditt. Så ser vi på det sammen.</p>
+      <p><strong>Hver måned får du:</strong></p>
+    </div>
+    <div class="cards">
+      <article class="card"><span class="num">1</span><h3>En coaching-samtale med meg, i gruppe</h3><p>Ta med det som skjer akkurat nå. Et gammelt mønster som er på vei tilbake. En grense som var tydelig i teorien, men blir vanskelig med ett bestemt menneske. Eller at alt går bra, og du vil gjøre det enda tryggere.</p><p>Vi ser på hva som skjer og finner et realistisk neste steg.</p></article>
+      <article class="card"><span class="num">2</span><h3>En peer group-samtale med andre medlemmer</h3><p>Du møter andre som også har gått gjennom kurset. Dere deler hva som fungerer og hva som er vanskelig. Du slipper å forklare hele reisen før du kommer til poenget.</p></article>
+      <article class="card"><span class="num">3</span><h3>Fellesskapet</h3><p>Et sted å stille spørsmål, dele og få støtte mellom samtalene. <span class="rv">Maren, bekreft: hvilken plattform fellesskapet bruker og hva som skjer der</span></p></article>
+      <article class="card"><span class="num">4</span><h3>Kurset, mens du er medlem</h3><p>Så lenge du er medlem, har du tilgang til Fra stress til ro, den forbedrede versjonen. Ikke fordi du skal ta det på nytt, men fordi nye situasjoner dukker opp. Da kan en øvelse du allerede har vært gjennom bli relevant på en helt ny måte. <span class="rv">Maren, bekreft: hva som er forbedret i kurset, og hva «tilgang» omfatter, for eksempel Ennea og de månedlige sendingene</span></p></article>
+    </div>
+    <p class="center"><a class="btn" href="#priser">Bli med i Pusterommet</a></p>
+  </div>
+</section>
+
+<!-- WHAT YOU CAN BRING -->
+<section>
+  <div class="wrap">
+    <div class="narrow center" style="margin:0 auto">
+      <span class="star-div" aria-hidden="true"></span>
+      <h2>Du trenger ikke et stort problem. Du kommer med livet.</h2>
+      <p class="lead">Dette kan du ta med inn:</p>
+    </div>
+    <div class="quotes">
+      <blockquote>«Jeg har begynt å jobbe mer, og kroppen reagerer mer enn jeg hadde håpet.»</blockquote>
+      <blockquote>«Jeg klarer ikke å skille mellom at jeg trenger å hvile og at jeg har begynt å unngå.»</blockquote>
+      <blockquote>«Jeg forstår mønsteret mitt mye bedre, men nå står jeg i en ny relasjon og vet ikke helt hvordan jeg skal bruke det.»</blockquote>
+      <blockquote>«Jeg har det egentlig bra, men kontakten med meg selv har blitt litt svakere de siste ukene.»</blockquote>
+      <blockquote>«Jeg skal ha en vanskelig samtale og vil møte den på en annen måte enn før.»</blockquote>
+      <blockquote>Eller: «Ingenting er galt. Jeg vil bare stoppe opp før månedene løper av gårde.»</blockquote>
+    </div>
+    <p class="center lead">Du trenger ikke gjøre deg selv til et nytt prosjekt for å bruke Pusterommet.</p>
+  </div>
+</section>
+
+<!-- ONE MONTH -->
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">Et eksempel</p>
+      <h2>Slik kan én måned se ut</h2>
+      <p>Tenk at du gradvis jobber mer igjen. Det går fint. Faktisk bedre enn du fryktet.</p>
+      <p>Så begynner små ting å endre seg. Du tar færre pauser. Du svarer på jobbting litt senere på kvelden. Du sier ja litt raskere.</p>
+      <p><strong>Ikke dramatisk. Men du kjenner igjen retningen.</strong></p>
+    </div>
+    <div class="month">
+      <p>I coaching-samtalen tar du med akkurat det. Vi spør:</p>
+      <ul class="qs">
+        <li>Er dette en travel periode som går over?</li>
+        <li>Er den gamle strategien på vei tilbake?</li>
+        <li>Trenger du en konkret grense?</li>
+        <li>Eller trenger du bare å akseptere at denne uka er krevende?</li>
+      </ul>
+      <p>I peer group-samtalen hører du at andre kjenner det samme. Et dårlig øyeblikk betyr ikke at du er tilbake på start.</p>
+      <p>Det er forskjell på å reagere på hvert signal og å forstå hva signalet betyr. Den forskjellen utforsker vi sammen.</p>
+      <p style="margin:0">Er det en rolig måned? Da får den være rolig. <span class="rv">Maren, bekreft: faste tidspunkt og ukedag for samtalene, og om opptak er tilgjengelig for de som ikke kan delta live</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- BONUS -->
+<section class="gift">
+  <div class="stars" style="position:absolute;inset:0" aria-hidden="true"></div>
+  <div class="lights" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative">
+    <div class="narrow center" style="margin:0 auto">
+      <p class="eyebrow">Gave til deg som blir med nå</p>
+      <h2>Romjulskalenderen: åtte luker, fem minutter om dagen</h2>
+      <p class="lead">Fra 25. desember til 1. januar åpner du én luke om dagen. Hver luke har en lyttefil på ca. fem minutter og en side du kan skrive ut og fylle ut.</p>
+    </div>
+    <div class="doors" role="list" aria-label="De åtte lukene">
+      <div class="door" role="listitem"><b>1</b><small>25. des</small></div>
+      <div class="door" role="listitem"><b>2</b><small>26. des</small></div>
+      <div class="door" role="listitem"><b>3</b><small>27. des</small></div>
+      <div class="door" role="listitem"><b>4</b><small>28. des</small></div>
+      <div class="door" role="listitem"><b>5</b><small>29. des</small></div>
+      <div class="door" role="listitem"><b>6</b><small>30. des</small></div>
+      <div class="door" role="listitem"><b>7</b><small>31. des</small></div>
+      <div class="door star" role="listitem"><b>★</b><small>1. jan</small></div>
+    </div>
+    <div class="steps">
+      <div><span class="d">25. og 26. desember</span><h3>Stopp</h3><p>Pust ut. Hvil uten dårlig samvittighet.</p></div>
+      <div><span class="d">27. til 29. desember</span><h3>Se</h3><p>Se tilbake på 2026. Hva tappet deg, og hva ga deg energi? Hvor dukket mønsteret ditt opp?</p></div>
+      <div><span class="d">30. desember til 1. januar</span><h3>Velg</h3><p>Tre grenser for 2027. Et brev til deg selv. Din plan for neste år.</p></div>
+    </div>
+    <div class="narrow center" style="margin:0 auto">
+      <p>Det er en liten måte å gå fra 2026 til 2027 på, uten å måtte prestere noe som helst.</p>
+      <p>Kalenderen får du når du blir med i Pusterommet innen <span class="ph">[SLUTTDATO]</span>. <span class="rv">Maren, bekreft: hvordan kalenderen leveres, og om alle som melder seg på innen fristen får den, også de som velger månedlig</span></p>
+      <a class="btn" href="#priser">Bli med og få kalenderen</a>
+    </div>
+  </div>
+</section>
+
+<!-- PRICES -->
+<section id="priser" class="stars">
+  <div class="wrap">
+    <div class="narrow center" style="margin:0 auto">
+      <span class="star-div" aria-hidden="true"></span>
+      <h2>Early bird-pris frem til <span class="ph">[SLUTTDATO]</span></h2>
+      <p class="lead">Du hører det først, og du får en pris som er litt lavere enn den blir senere. Velg det som passer deg nå.</p>
+    </div>
+    <div class="prices">
+      <article class="price">
+        <h3>Månedlig</h3>
+        <span class="old">3 990 kr per måned</span>
+        <p class="new"><span class="ph">[EARLY BIRD-PRIS]</span> <span class="per">per måned</span></p>
+        <p>For deg som vil ha størst mulig fleksibilitet og ta én måned av gangen.</p>
+        <a class="btn ghost" href="#">Velg månedlig</a>
+      </article>
+      <article class="price">
+        <h3>6 måneder</h3>
+        <span class="old">20 990 kr</span>
+        <p class="new"><span class="ph">[EARLY BIRD-PRIS]</span> <span class="per">for 6 måneder</span></p>
+        <p>For deg som vil ha en tydelig periode med struktur etter kurset.</p>
+        <p class="per">Normalprisen tilsvarer ca. 3 498 kr per måned.</p>
+        <a class="btn ghost" href="#">Velg 6 måneder</a>
+      </article>
+      <article class="price best">
+        <span class="badge">Laveste månedspris</span>
+        <h3>12 måneder</h3>
+        <span class="old">39 000 kr</span>
+        <p class="new"><span class="ph">[EARLY BIRD-PRIS]</span> <span class="per">for 12 måneder</span></p>
+        <p>For deg som vil ha Pusterommet gjennom et helt år, og den laveste månedsprisen.</p>
+        <p class="per">Normalprisen tilsvarer 3 250 kr per måned. Et helt år betyr at Pusterommet kan følge deg gjennom flere sesonger: perioder der ting flyter, perioder med mer press, nye valg og nye situasjoner.</p>
+        <a class="btn" href="#">Velg 12 måneder</a>
+      </article>
+    </div>
+    <div class="incl narrow" style="margin:0 auto">
+      <p><strong>Alle tre inkluderer:</strong></p>
+      <ul class="ticks">
+        <li>En coaching-samtale med Maren og en peer group-samtale hver måned</li>
+        <li>Fellesskapet</li>
+        <li>Tilgang til kurset mens du er medlem</li>
+        <li>Romjulskalenderen</li>
+      </ul>
+      <p style="margin:0">Early bird-prisen gjelder til <span class="ph">[SLUTTDATO]</span>. Etter det gjelder ordinær pris. <span class="rv">Maren, bekreft: hva som skjer når 6- og 12-månedersperioden er over (fornyelse eller avslutning), om månedlig kan sies opp når som helst, og refusjonsvilkår</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ALTERNATIVES -->
+<section class="band">
+  <div class="wrap narrow">
+    <h2 class="center">Hva er alternativene?</h2>
+    <div class="opts">
+      <div><strong>Du kan avslutte her og fortsette på egen hånd.</strong><br>Det er et helt reelt og godt valg. Du har verktøy du kan bruke videre uten å kjøpe noe mer.</div>
+      <div><strong>Du kan bruke individuell coaching når behovet oppstår.</strong><br>Fire 1-til-1-samtaler koster 10 800 kr, og du tar én samtale om gangen.</div>
+      <div><strong>Eller du kan velge en lettere struktur over tid.</strong><br>Pusterommet gir deg løpende coaching, sparring og fellesskap, med en fast rytme hver måned. Ikke for å holde deg «på sporet», men for å ha et sted å stoppe opp mens det du har lært blir en naturlig del av hverdagen.</div>
+    </div>
+    <table>
+      <thead><tr><th scope="col"><span class="sr">&nbsp;</span></th><th scope="col">Individuell coaching</th><th scope="col">Pusterommet</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Pris</th><td>10 800 kr for fire 1-til-1-samtaler</td><td>Fra 3 250 kr per måned (12 måneder, normalpris)</td></tr>
+        <tr><th scope="row">Format</th><td>Én-til-én, én samtale av gangen</td><td>Løpende coaching, sparring og fellesskap</td></tr>
+      </tbody>
+    </table>
+    <p><span class="rv">Maren, bekreft: at individuell 1-til-1-coaching fortsatt tilbys til 10 800 kr for fire samtaler. Coaching i Pusterommet er i gruppe, så sammenligningen gjelder pris og format.</span></p>
+    <p class="center"><a class="btn" href="#priser">Bli med i Pusterommet</a></p>
+  </div>
+</section>
+
+<!-- OBJECTION + WHY -->
+<section>
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">Hvis du kjenner på dette</p>
+      <h2>«Jeg tror egentlig jeg trenger en pause»</h2>
+      <p>Det kan godt hende.</p>
+      <p>Og jeg har ikke lyst til å gjøre behovet ditt for pause om til et nytt «mønster» du skal jobbe med. Noen ganger trenger vi rett og slett mindre. Det er helt greit.</p>
+      <p>Derfor er Pusterommet ikke laget som et nytt prosjekt du skal holde tritt med.</p>
+      <ul class="ticks">
+        <li>Det finnes ingen modul du kan bli hengende etter i.</li>
+        <li>Ingen lekser.</li>
+        <li>Ingen plan som sier hvor du burde være.</li>
+      </ul>
+      <p><strong>Kurset hadde en retning du skulle følge. I Pusterommet følger vi livet ditt.</strong></p>
+      <p>Hvis du trenger en rolig måned, får den være rolig. Hvis noe viktig dukker opp, har du et sted å ta det med. Og hvis du bare vil stoppe opp og kjenne etter, er det også nok.</p>
+    </div>
+    <div>
+      <figure class="portrait" style="margin:0 0 32px;aspect-ratio:1/1;border-radius:var(--r)"><img src="https://haphuongharley-wq.github.io/maren-bw-2026-review/pages/img/maren-stol.jpg" alt="Maren sitter i en stol" width="800" height="800" loading="lazy"></figure>
+      <h3>Derfor laget jeg Pusterommet</h3>
+      <p>Jeg syntes ikke det riktige svaret på «Hva gjør jeg nå som jeg er ferdig?» var «Her er et nytt kurs».</p>
+      <p>Du trenger ikke enda en ting å komme deg gjennom. Jeg ville heller lage et rom som er der mens livet fortsetter. Et sted der du ikke trenger å følge en plan, men kan komme og si: «Dette er det som skjer akkurat nå.»</p>
+      <p>Og så ser vi derfra. Det er hele tanken.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY FIRST -->
+<section class="band stars">
+  <div class="wrap narrow center">
+    <span class="star-div" aria-hidden="true"></span>
+    <h2>Hvorfor du hører det først</h2>
+    <p>Du har gått gjennom kurset med meg, og du har hørt meg snakke om Pusterommet. Da synes jeg du skal få vite det først.</p>
+    <p>Derfor får du en early bird-pris og Romjulskalenderen, før jeg åpner for flere.</p>
+    <p>Prisen gjelder til <span class="ph">[SLUTTDATO]</span>. Det er den eneste fristen. <span class="rv">Maren, bekreft: klokkeslett for fristen</span></p>
+    <a class="btn" href="#priser">Bli med i Pusterommet</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap narrow faq">
+    <h2 class="center">Ofte stilte spørsmål</h2>
+    <details><summary>Er dette et nytt kurs?</summary><p>Nei. Det er ingen ny modulrekke eller pensumplan. Pusterommet er coaching, sparring og fellesskap rundt livet du lever etter kurset.</p></details>
+    <details><summary>Betyr dette at kurset ikke var nok?</summary><p>Nei. Kurset er komplett. Pusterommet er et tilbud for deg som vil ha litt struktur rundt tiden etterpå. Du trenger det ikke for å lykkes.</p></details>
+    <details><summary>Jeg er ikke helt ferdig med kurset ennå. Kan jeg bli med nå?</summary><p>Ja. <span class="rv">Maren, bekreft: at personer som fortsatt er midt i siste del av kurset kan bli med nå, og hvordan startdato fungerer</span></p></details>
+    <details><summary>Hva får jeg hver måned?</summary><p>En coaching-samtale med meg i gruppe og en peer group-samtale med andre medlemmer. I tillegg fellesskapet og tilgang til kurset. <span class="rv">Maren, bekreft: varighet på samtalene</span></p></details>
+    <details><summary>Må jeg være med live?</summary><p><span class="rv">Maren, bekreft: om samtalene tas opp og om opptakene er tilgjengelige for medlemmer</span></p></details>
+    <details><summary>Når er samtalene?</summary><p><span class="rv">Maren, bekreft: dag og tid, og første samtale etter oppstart</span></p></details>
+    <details><summary>Beholder jeg tilgangen til kurset?</summary><p>Ja, så lenge du er medlem. <span class="rv">Maren, bekreft: formulering, og hva som er forbedret</span></p></details>
+    <details><summary>Må jeg gjennom kurset på nytt?</summary><p>Nei. Du går tilbake til noe bare hvis du ønsker det, eller fordi det har blitt relevant på en ny måte.</p></details>
+    <details><summary>Hva hvis jeg vil tenke mindre på selvutvikling en stund?</summary><p>Det er helt greit. Pusterommet krever ikke at du hele tiden jobber med deg selv. Noen ganger er det viktigste å leve.</p></details>
+    <details><summary>Hvilket alternativ bør jeg velge?</summary><p>Månedlig passer hvis du vil ta én måned av gangen. Seks måneder passer hvis du vil ha en tydelig periode etter kurset. Tolv måneder passer hvis du vil ha et fast sted gjennom et helt år, og den laveste månedsprisen.</p></details>
+    <details><summary>Hva skjer etter early bird-fristen?</summary><p>Da gjelder ordinær pris: 3 990 kr per måned, 20 990 kr for 6 måneder eller 39 000 kr for 12 måneder.</p></details>
+    <details><summary>Hvordan sier jeg opp, og kan jeg få pengene tilbake?</summary><p><span class="rv">Maren, bekreft: oppsigelsesvilkår og refusjonsvilkår. Sjekkout-siden har ingen garantiseksjon, så ikke lov noe her som ikke er avklart.</span></p></details>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="closing">
+  <div class="wrap narrow center">
+    <span class="star-div" aria-hidden="true"></span>
+    <h2>Fra meg til deg</h2>
+    <p>Du har gjort et stort arbeid. Det vil jeg ikke at Pusterommet skal ta fra deg.</p>
+    <p>Dette er ikke «det du egentlig skulle gjøre etter kurset». Det er et tilbud. En mulighet.</p>
+    <p>For deg som kjenner at du ikke trenger mer undervisning, men at et rolig rom for coaching, sparring og fellesskap ville vært godt mens det nye får bli en naturlig del av livet.</p>
+    <p>Hvis det er der du er, ville jeg likt å ha deg med.</p>
+    <p>Ta vare på deg selv.</p>
+    <p class="sig">Klem fra Maren</p>
+    <a class="btn" href="#priser">Bli med i Pusterommet</a>
+    <p class="micro">Early bird-pris og Romjulskalenderen frem til <span class="ph">[SLUTTDATO]</span>.</p>
+  </div>
+</section>
+
+</main>
+<footer>Det lille pusterommet · Utkast til gjennomlesning, ikke publisert</footer>
+
+<script>
+document.getElementById('rvt').addEventListener('click',function(){
+  var on=document.body.classList.toggle('clean');
+  this.setAttribute('aria-pressed',on);this.textContent=on?'Vis merknader':'Skjul merknader';
+});
+</script>
+</body>
+</html>
