@@ -48,13 +48,13 @@ intro_html = markdown.markdown(re.sub(r"^# .+\n", "", intro).strip().replace("\n
 
 page = f"""<!DOCTYPE html>
 <html lang="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>Pusterommet · e-postene (utkast)</title>
+<meta name="robots" content="noindex,nofollow"><title>Medlemskapet · e-postene (utkast)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="review.css"></head>
 <body>
 <nav class="topnav"><a href="./">← Oversikt</a><a href="salgsside.html">Salgssiden</a><a class="on" href="e-poster.html" aria-current="page">E-postene</a></nav>
-<header class="hd"><p class="eyebrow">Pusterommet · early bird</p><h1>E-postene</h1>{intro_html}</header>
+<header class="hd"><p class="eyebrow">Medlemskapet · early bird</p><h1>E-postene</h1>{intro_html}</header>
 <nav class="mnav" aria-label="E-poster">{''.join(nav)}</nav>
 <main class="mails">{''.join(cards)}</main>
 <footer>Det lille pusterommet · Utkast til gjennomlesning. «Kari» står i stedet for fornavnet.</footer>
