@@ -63,7 +63,7 @@ def build(src, out):
     assert "{{" not in body, "unfilled link"
     fonts = "\n".join(re.findall(r"<link [^>]*(?:gstatic|googleapis)[^>]*>", s))
     (HERE / "kajabi").mkdir(exist_ok=True)
-    code = f'{fonts}\n<style>\n{scope(css)}\n.ms{{overflow-x:clip}}\n</style>\n<div class="ms">\n{body.strip()}\n</div>\n'
+    code = f'{fonts}\n<style>\n{scope(css)}\n.ms{{overflow-x:clip}}\n[data-nova-role="powered-by"]{{display:none!important}}\n</style>\n<div class="ms">\n{body.strip()}\n</div>\n'
     (HERE / "kajabi" / out).write_text(code)
     print(out, len(code), "chars")
 
