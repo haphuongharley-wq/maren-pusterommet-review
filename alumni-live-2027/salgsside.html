@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Medlemskapet · etter samlingen 12. januar (utkast)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --white:#fff;--snow:#FBFAF7;--frost:#F3F5F9;--line:#E6E9F0;
+  --navy:#142340;--navy-2:#274472;--ink:#1f2a3d;--slate:#56627a;
+  --gold:#AB9461;--gold-t:#74602f;--gold-l:#d8c79c;--gold-xl:#f7f1e3;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --r:20px;--r-sm:12px;--sec:clamp(72px,10vw,128px);
+  --sh:0 1px 2px rgba(20,35,64,.05),0 18px 40px -20px rgba(20,35,64,.22);
+  --ease:cubic-bezier(.2,.7,.2,1)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);font:400 18px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);color:var(--navy);font-weight:600;line-height:1.1;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6.4vw,4.4rem)}
+h2{font-size:clamp(2rem,4.4vw,3rem)}
+h3{font-size:1.6rem}
+p{margin:0 0 1em}
+a{color:var(--navy-2)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:720px}
+.center{text-align:center}
+section{padding:var(--sec) 0;position:relative}
+.eyebrow{display:inline-flex;align-items:flex-start;gap:10px;font:600 .78rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-t);margin-bottom:18px}
+.eyebrow::before{content:"";width:12px;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z' fill='%23AB9461'/%3E%3C/svg%3E") no-repeat center/contain}
+.lead{font-size:1.18rem;color:var(--slate)}
+.star-div{display:block;width:150px;height:16px;margin:0 auto 22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='16' viewBox='0 0 150 16'%3E%3Cpath d='M0 8h60M90 8h60' stroke='%23AB9461' stroke-width='1'/%3E%3Cpath d='M75 1l2 5 5 2-5 2-2 5-2-5-5-2 5-2z' fill='%23AB9461'/%3E%3C/svg%3E") no-repeat center/contain}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;border-radius:999px;background:var(--navy);color:#fff;font:600 1rem/1 var(--sans);text-decoration:none;border:0;cursor:pointer;box-shadow:0 14px 30px -16px rgba(20,35,64,.8);transition:transform .2s var(--ease),background .2s var(--ease),box-shadow .2s var(--ease)}
+.btn::after{content:"";width:12px;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z' fill='%23d8c79c'/%3E%3C/svg%3E") no-repeat center/contain}
+.btn:hover{background:var(--navy-2);transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:transparent;color:var(--navy);border:1.5px solid var(--navy);box-shadow:none}
+.btn.ghost:hover{background:var(--frost)}
+.micro{font-size:.9rem;color:var(--slate);margin-top:14px}
+
+/* top bar + lights */
+.topbar{background:var(--navy);color:#eef1f7;text-align:center;font-size:.92rem;padding:10px 16px}
+.topbar b{color:var(--gold-l);font-weight:600}
+.lights{position:absolute;left:0;right:0;top:0;height:34px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='34' viewBox='0 0 240 34'%3E%3Cpath d='M0 6 Q60 30 120 6 T240 6' fill='none' stroke='%23AB9461' stroke-opacity='.45' stroke-width='1'/%3E%3Cg%3E%3Ccircle cx='30' cy='15' r='3.2' fill='%23d8c79c'/%3E%3Ccircle cx='60' cy='18' r='3.2' fill='%23274472'/%3E%3Ccircle cx='90' cy='15' r='3.2' fill='%23d8c79c'/%3E%3Ccircle cx='150' cy='15' r='3.2' fill='%23d8c79c'/%3E%3Ccircle cx='180' cy='18' r='3.2' fill='%23274472'/%3E%3Ccircle cx='210' cy='15' r='3.2' fill='%23d8c79c'/%3E%3C/g%3E%3C/svg%3E") repeat-x 0 0/240px 34px;animation:glow 2.8s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.65}to{opacity:1}}
+
+/* starfield on white */
+.stars::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'%3E%3Cg fill='%23AB9461'%3E%3Cpath d='M40 30l2 6 6 2-6 2-2 6-2-6-6-2 6-2z' opacity='.5'/%3E%3Cpath d='M190 70l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5z' opacity='.4'/%3E%3Cpath d='M120 180l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z' opacity='.45'/%3E%3Ccircle cx='90' cy='60' r='1.2' opacity='.5'/%3E%3Ccircle cx='160' cy='130' r='1' opacity='.4'/%3E%3Ccircle cx='30' cy='150' r='1.3' opacity='.4'/%3E%3Ccircle cx='230' cy='210' r='1.1' opacity='.4'/%3E%3C/g%3E%3C/svg%3E");background-size:420px 420px;opacity:.55}
+.stars>*{position:relative}
+
+/* hero */
+.hero{overflow:hidden;padding:clamp(72px,9vw,120px) 0 var(--sec);background:linear-gradient(180deg,var(--white) 0%,var(--snow) 100%)}
+.hero-grid{display:grid;gap:48px;align-items:center}
+@media(min-width:940px){.hero-grid{grid-template-columns:1.15fr .85fr;gap:72px}}
+.hero h1 em{font-style:italic;color:var(--navy-2)}
+.hero .sub{font-size:1.2rem;color:var(--ink);max-width:560px}
+.hero .sub2{color:var(--slate);max-width:540px}
+.portrait{position:relative;border-radius:200px 200px var(--r) var(--r);overflow:hidden;aspect-ratio:4/5;box-shadow:var(--sh);border:6px solid #fff;outline:1px solid var(--gold-l)}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.sprig{position:absolute;top:-30px;right:-24px;width:160px;height:108px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='120' viewBox='0 0 180 120' fill='none' stroke='%23AB9461' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M8 100C50 80 100 60 172 18'/%3E%3Cpath d='M30 90l-2 -14M30 90l10 12'/%3E%3Cpath d='M52 80l0 -14M52 80l12 12'/%3E%3Cpath d='M74 70l2 -14M74 70l13 12'/%3E%3Cpath d='M96 60l3 -14M96 60l13 12'/%3E%3Cpath d='M118 50l4 -14M118 50l13 12'/%3E%3Cpath d='M140 38l5 -14M140 38l12 12'/%3E%3Cpath d='M160 26l5 -14M160 26l10 12'/%3E%3Ccircle cx='60' cy='92' r='4' fill='%23274472' stroke='none'/%3E%3Ccircle cx='70' cy='97' r='3.4' fill='%23274472' stroke='none'/%3E%3Ccircle cx='64' cy='101' r='3' fill='%23AB9461' stroke='none'/%3E%3C/svg%3E") no-repeat center/contain;transform:rotate(-4deg);pointer-events:none;z-index:2}
+.fig-wrap{position:relative;max-width:420px;margin:0 auto}
+
+/* lists, cards */
+.two{display:grid;gap:48px}
+@media(min-width:900px){.two{grid-template-columns:1fr 1fr;gap:72px;align-items:start}}
+.ticks{list-style:none;padding:0;margin:0 0 1.2em}
+.ticks li{position:relative;padding-left:28px;margin:.4em 0}
+.ticks li::before{content:"";position:absolute;left:0;top:.55em;width:12px;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z' fill='%23AB9461'/%3E%3C/svg%3E") no-repeat center/contain}
+.cards{display:grid;gap:20px;margin:36px 0}
+@media(min-width:760px){.cards{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;box-shadow:var(--sh)}
+.card .num{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold-xl);color:var(--gold-t);font:600 1.2rem/1 var(--serif);margin-bottom:14px;border:1px solid var(--gold-l)}
+.card h3{margin-bottom:.4em}
+.card p:last-child{margin-bottom:0}
+.band{background:var(--snow);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.quotes{display:grid;gap:14px;margin:32px 0}
+@media(min-width:760px){.quotes{grid-template-columns:1fr 1fr}}
+.quotes blockquote{margin:0;padding:20px 22px;background:#fff;border-left:3px solid var(--gold);border-radius:0 var(--r-sm) var(--r-sm) 0;font:500 1.3rem/1.35 var(--serif);color:var(--navy);font-style:italic}
+.quotes blockquote.wide{grid-column:1/-1;text-align:center;border-left:0;border-top:1px solid var(--gold-l);border-bottom:1px solid var(--gold-l);border-radius:0;background:transparent}
+.month{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,4vw,44px);box-shadow:var(--sh)}
+.month .qs{list-style:none;padding:0;margin:14px 0 22px;display:grid;gap:8px}
+.month .qs li{padding:12px 16px;background:var(--frost);border-radius:var(--r-sm);color:var(--navy);font-weight:500}
+
+/* calendar bonus: navy block */
+.gift{background:var(--navy);color:#e9edf5}
+.gift h2{color:#fff}
+.gift .eyebrow{color:var(--gold-l)}
+.gift .eyebrow::before{filter:brightness(1.4)}
+.gift .lead{color:#c9d2e3}
+.gift .stars::before{opacity:.35}
+.doors{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:34px 0 28px}
+@media(min-width:760px){.doors{grid-template-columns:repeat(8,1fr)}}
+.door{aspect-ratio:3/4;border:1px solid rgba(216,199,156,.45);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:rgba(255,255,255,.04);transition:transform .25s var(--ease),background .25s var(--ease)}
+.door:hover{transform:translateY(-3px);background:rgba(255,255,255,.08)}
+.door b{font:600 1.8rem/1 var(--serif);color:var(--gold-l)}
+.door small{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#aeb9cf}
+.door.star b{font-size:1.5rem}
+.steps{display:grid;gap:16px;margin-bottom:28px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps div{border-top:1px solid rgba(216,199,156,.5);padding-top:14px}
+.steps h3{color:#fff;font-size:1.5rem;margin-bottom:.2em}
+.steps p{color:#c9d2e3;margin:0;font-size:1rem}
+.steps .d{display:block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-l);margin-bottom:6px}
+.gift .btn{background:#fff;color:var(--navy)}
+.gift .btn:hover{background:var(--gold-xl)}
+.gift .btn::after{filter:brightness(.7)}
+
+/* pricing */
+.prices{display:grid;gap:20px;margin:40px 0 24px;align-items:stretch}
+@media(min-width:900px){.prices{grid-template-columns:repeat(3,1fr)}}
+.price{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:32px 28px;box-shadow:var(--sh)}
+.price h3{font-size:1.9rem;margin-bottom:.2em}
+.price .old{color:var(--slate);text-decoration:line-through;text-decoration-color:var(--gold);font-size:1rem}
+.price .new{font:600 1.9rem/1.2 var(--serif);color:var(--navy);margin:4px 0 12px}
+.price .per{font-size:.92rem;color:var(--slate)}
+.price p{font-size:1rem}
+.price .btn{width:100%}
+.pay{margin-top:auto;display:grid;gap:12px;justify-items:center}
+.price .fine{font-size:.875rem;line-height:1.5;color:var(--slate);margin:4px 0 0;text-align:center}
+.fine a{color:var(--navy);text-underline-offset:3px}
+.vipps img{display:block;width:100%;max-width:320px;border-radius:999px}
+.price.best{border:2px solid var(--gold);background:linear-gradient(180deg,var(--gold-xl),#fff 45%)}
+.price .badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--navy);color:var(--gold-l);font:600 .72rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:8px 14px;border-radius:999px;white-space:nowrap}
+.incl{background:var(--frost);border-radius:var(--r);padding:24px 28px;text-align:left}
+
+/* compare table */
+table{width:100%;border-collapse:collapse;margin:28px 0;font-size:1rem;background:#fff;border-radius:var(--r-sm);overflow:hidden;box-shadow:var(--sh)}
+th,td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--navy);color:#fff;font-weight:600}
+thead th:last-child{color:var(--gold-l)}
+tbody th{color:var(--slate);font-weight:500;width:22%}
+.opts{display:grid;gap:14px}
+.opts div{padding:18px 22px;border:1px solid var(--line);border-radius:var(--r-sm)}
+.opts div:last-child{border-color:var(--gold);background:var(--gold-xl)}
+
+/* faq */
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:64px;padding:12px 0;font:600 1.3rem/1.3 var(--serif);color:var(--navy)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:32px;height:32px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--gold-l);color:var(--gold-t);font:400 1.3rem/1 var(--sans);transition:transform .25s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 20px;margin:0;color:var(--ink)}
+
+/* closing */
+.closing{background:linear-gradient(180deg,var(--snow),var(--white))}
+.sig{font:italic 500 2rem/1 var(--serif);color:var(--navy-2);margin:18px 0 32px}
+footer{padding:40px 0;text-align:center;color:var(--slate);font-size:.88rem;border-top:1px solid var(--line)}
+
+
+.hl{background:linear-gradient(transparent 58%,var(--gold-l) 58%);color:var(--navy);font-weight:600;padding:0 2px}
+.forever{display:inline-block;margin:0 0 18px;padding:10px 22px;border-radius:999px;background:var(--navy);color:#fff;font:600 1rem/1.3 var(--sans);letter-spacing:.02em}
+.forever strong{color:var(--gold-l);text-transform:uppercase;letter-spacing:.14em}
+.tag10{display:inline-block;margin:8px 0 0;padding:4px 10px;border-radius:999px;background:var(--gold-xl);border:1px solid var(--gold-l);color:var(--gold-t);font:600 .72rem/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;align-self:flex-start}
+.tms{display:grid;gap:20px;margin-top:36px}
+@media(min-width:900px){.tms{grid-template-columns:repeat(3,1fr)}}
+.tm{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:14px}
+.tm img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:2px solid var(--gold-l)}
+.tm blockquote{margin:0;font:italic 500 1.25rem/1.45 var(--serif);color:var(--navy)}
+.tm figcaption{margin-top:auto;font-size:.9rem;font-weight:600;color:var(--gold-t);letter-spacing:.04em}
+.ennea{margin:28px 0 36px;padding:34px 32px;border-radius:var(--r);background:var(--navy);color:#fff}
+.ennea .eyebrow{color:#d8c79c}
+.ennea h3{color:#fff;font-size:clamp(1.8rem,4vw,2.4rem);margin:0 0 .4em}
+.ennea p{color:#e6eaf2;max-width:62ch}
+.ennea ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.ennea li{padding:14px 18px;border-radius:14px;background:rgba(255,255,255,.08);color:#fff}
+@media(min-width:860px){.ennea ul{grid-template-columns:repeat(3,1fr)}}
+.reg{display:none!important}
+.eb-over .eb{display:none!important}
+.eb-over .reg{display:revert!important}
+.eb-over a.btn.reg{display:inline-flex!important}
+.cmp{display:grid;gap:20px;margin-top:36px}
+@media(min-width:860px){.cmp{grid-template-columns:.85fr 1.15fr;align-items:stretch}}
+.cmp .col{border:1px solid var(--line);border-radius:var(--r);padding:28px 30px;background:var(--snow)}
+.cmp .col h3{font-size:1.7rem}
+.cmp ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cmp li{position:relative;padding-left:26px;color:var(--slate)}
+.cmp li::before{content:"";position:absolute;left:2px;top:.7em;width:8px;height:8px;border-radius:50%;background:var(--line)}
+.cmp .up2{background:#fff;border:2px solid var(--gold);box-shadow:var(--sh)}
+.cmp .up2 li{color:var(--ink)}
+.cmp .up2 b{color:var(--navy)}
+.cmp .up2 li::before{width:12px;height:12px;border-radius:0;left:0;top:.55em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z' fill='%23AB9461'/%3E%3C/svg%3E") no-repeat center/contain}
+.up{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.up li{display:grid;gap:2px;padding:18px 22px 18px 52px;position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);box-shadow:var(--sh)}
+.up li::before{content:"";position:absolute;left:20px;top:24px;width:16px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z' fill='%23AB9461'/%3E%3C/svg%3E") no-repeat center/contain}
+.up b{color:var(--navy);font-weight:600}
+.up span{color:var(--slate);font-size:1rem}
+/* review notes */
+.rv{display:inline;background:#fff3c4;color:#5a4400;border-radius:4px;padding:1px 6px;font:500 .82rem/1.6 var(--sans);font-style:normal;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.ph{background:var(--gold-xl);color:var(--gold-t);border:1px dashed var(--gold);border-radius:6px;padding:0 6px;font-weight:600;white-space:nowrap}
+.gift .rv{background:#3b3315;color:#f3e3a6}
+body.clean .rv{display:none}
+.rvbar{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 16px;box-shadow:var(--sh);font-size:.85rem;color:var(--slate)}
+.rvbar button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--navy);background:#fff;color:var(--navy);font:600 .85rem var(--sans);cursor:pointer}
+.rvbar button:hover{background:var(--frost)}
+
+/* entrance */
+@media (prefers-reduced-motion:no-preference){
+  .rise{animation:rise .8s var(--ease) both}
+  .rise.d2{animation-delay:.12s}.rise.d3{animation-delay:.24s}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){.lights{animation:none}*{transition:none!important}}
+</style>
+<link rel="stylesheet" href="nav.css"></head>
+<body>
+
+
+<nav class="topnav" aria-label="Sider"><a href="index.html">Planen</a><a href="pamelding.html">Påmelding</a><a href="takk.html">Takkesiden</a><a href="kart.html">Kartet</a><a href="e-poster.html">E-post og SMS</a><a href="salgsside.html" class="on" aria-current="page">Salgssiden</a></nav>
+<div class="topbar eb">Etter samlingen 12. januar: <b>lavere pris så lenge du er medlem</b>, frem til fredag 15. januar kl. 23.59.</div>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow rise">For deg som har gått programmet med meg</p>
+      <h1 class="rise d2">Kartet viser hvor du sklir. <em>Medlemskapet er der du ikke går alene.</em></h1>
+      <p class="sub rise d3">Januar er bare første gang i år. Tegnene kommer tilbake når presset kommer tilbake, i mars, i juni og i oktober<span class="eb">. Frem til fredag 15. januar kl. 23.59 får du <strong class="hl">en lavere pris, så lenge du er medlem</strong></span>.</p>
+      <p class="sub2">Du skal ikke starte på nytt. Medlemskapet er et fast sted å komme tilbake til, med meg, med de andre og med Ennea, hver gang du kjenner igjen et tegn.</p>
+      <a class="btn" href="#priser">Bli med i medlemskapet her!</a>
+      <p class="micro eb">Lavere pris så lenge du er medlem, frem til fredag 15. januar kl. 23.59.</p>
+    </div>
+    <div class="fig-wrap">
+      <figure class="portrait" style="margin:0"><img style="object-position:50% 35%" src="img/maren-lenestol.jpg" alt="Maren Kvalvaag-Toven sitter i en blå lenestol" width="800" height="1199" fetchpriority="high"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSITION -->
+<section>
+  <div class="wrap narrow">
+    <span class="star-div" aria-hidden="true"></span>
+    <h2 class="center">Du har bygget en grunnmur. Nå begynner den å bli testet i hverdagen.</h2>
+    <ul class="ticks">
+      <li>Kanskje du kjenner kroppen tidligere enn før.</li>
+      <li>Kanskje du forstår hvorfor noen situasjoner setter i gang så mye i deg.</li>
+      <li>Kanskje noen grenser har blitt tydeligere.</li>
+    </ul>
+    <p><strong>Det er ekte endring.</strong></p>
+    <p>Men programmet har en slutt. Det har ikke livet. Plutselig er det ingen neste uke som sier «nå skal du se på dette».</p>
+    <p>Jobben blir travlere. En relasjon utfordrer deg. Det kommer en periode med mye press. Og midt i det skal det du har lært bli mer enn kunnskap. Det skal bli erfaring.</p>
+    <p>Jeg vil ikke at du skal sitte alene med den delen. Ikke fordi noe er galt. Men fordi det er lettere å ta vare på det du har bygget når du har litt struktur rundt deg, mens ting fortsatt går bra.</p>
+    <p class="center" style="margin-top:32px"><a class="btn" href="#priser">Bli med i medlemskapet</a></p>
+  </div>
+</section>
+
+<!-- WHAT IT IS -->
+<section class="band stars">
+  <div class="wrap">
+    <div class="narrow center" style="margin:0 auto">
+      <p class="eyebrow">Hva medlemskapet er</p>
+      <h2>En lett struktur for tiden etter programmet</h2>
+      <p class="lead">Det er ikke et nytt kurs. Det er ingen ny modulrekke, ingen lekser og ingen plan som sier hvor du burde være. Du tar med det som faktisk skjer i livet ditt. Så ser vi på det sammen.</p>
+      <p><strong>Hver måned får du:</strong></p>
+    </div>
+    <div class="cards">
+      <article class="card"><span class="num">1</span><h3>En coaching-samtale med meg, i gruppe</h3><p>Ta med det som skjer akkurat nå. Et gammelt mønster som er på vei tilbake. En grense som var tydelig i teorien, men blir vanskelig med ett bestemt menneske. Eller at alt går bra, og du vil gjøre det enda tryggere.</p><p>Vi ser på hva som skjer og finner et realistisk neste steg.</p></article>
+      <article class="card"><span class="num">2</span><h3>En livesending med meditasjon</h3><p>Hver måned går vi i dybden på ett tema, live med meg. Vi mediterer også sammen, så du får en pause midt i det som skjer.</p></article>
+      <article class="card"><span class="num">3</span><h3>Fellesskapet</h3><p>Et sted å stille spørsmål, dele og få støtte mellom samtalene. Jeg følger med der selv.</p></article>
+      <article class="card"><span class="num">4</span><h3>Det nye Fra stress til ro</h3><p>Så lenge du er medlem, har du det nye Fra stress til ro, med Enneagram-videoene for din type. Se hva som er nytt under.</p></article>
+    </div>
+    <div class="ennea">
+      <p class="eyebrow">Støtte når du trenger det</p>
+      <h3>Ennea, AI-boten som svarer deg døgnet rundt</h3>
+      <p>Det som er vanskelig, kommer sjelden akkurat når vi har en samling. Ennea kan Enneagrammet og Fra stress til ro, og svarer på spørsmålene dine 24 timer i døgnet, 7 dager i uken. Du kan for eksempel spørre:</p>
+      <ul><li>Hvorfor reagerer jeg sånn i denne situasjonen?</li><li>Hvordan kan jeg sette en grense her, med min type?</li><li>Hvilken øvelse kan hjelpe meg akkurat nå?</li></ul>
+    </div>
+    <p class="center"><a class="btn" href="#priser">Bli med i medlemskapet</a></p>
+  </div>
+</section>
+
+<!-- UPGRADE -->
+<section>
+  <div class="wrap">
+    <div class="narrow center" style="margin:0 auto">
+      <p class="eyebrow">Hva er nytt siden Pusteromprogrammet</p>
+      <h2>Mer enn du hadde før</h2>
+      <p class="lead"><strong>«Fra stress til ro» har fått en betydelig oppgradering med bl.a. videoer og coaching spesifikke for din Enneagramtype.</strong> I medlemskapet får du det sammen med samlinger og et fellesskap du ikke hadde før.</p>
+    </div>
+    <div class="cmp">
+      <div class="col">
+        <h3>I Pusteromprogrammet</h3>
+        <ul>
+          <li>Coaching med meg i tre måneder</li>
+          <li>Den første versjonen av Fra stress til ro, som bonus</li>
+        </ul>
+      </div>
+      <div class="col up2">
+        <h3>I medlemskapet</h3>
+        <ul>
+          <li><b>Det nye Fra stress til ro:</b> 12 uker med en tydelig vei, fra stress og hvile til mønstre, grenser og varig endring</li>
+          <li><b>Videoer laget for akkurat din Enneagramtype,</b> om dine stressmønstre og hvordan du setter grenser</li>
+          <li><b>Ennea,</b> en AI-assistent som kan Enneagrammet og kurset, og som svarer deg døgnet rundt</li>
+          <li><b>Kartlegging før og etter,</b> så du ser din egen fremgang</li>
+          <li><b>To samlinger med meg hver måned:</b> coaching i gruppe, og en livesending med meditasjon der vi går i dybden på ett tema</li>
+          <li><b>Et fellesskap</b> med andre som kjenner det samme språket</li>
+          <li><b>Ingen sluttdato.</b> Du er med så lenge det gir deg noe</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU CAN BRING -->
+<section>
+  <div class="wrap">
+    <div class="narrow center" style="margin:0 auto">
+      <span class="star-div" aria-hidden="true"></span>
+      <h2>Du trenger ikke et stort problem. Du kommer med livet.</h2>
+      <p class="lead">Dette kan du ta med inn:</p>
+    </div>
+    <div class="quotes">
+      <blockquote>«Jeg har begynt å jobbe mer, og kroppen reagerer mer enn jeg hadde håpet.»</blockquote>
+      <blockquote>«Jeg klarer ikke å skille mellom at jeg trenger å hvile og at jeg har begynt å unngå.»</blockquote>
+      <blockquote>«Jeg forstår mønsteret mitt mye bedre, men nå står jeg i en ny relasjon og vet ikke helt hvordan jeg skal bruke det.»</blockquote>
+      <blockquote>«Jeg har det egentlig bra, men kontakten med meg selv har blitt litt svakere de siste ukene.»</blockquote>
+      <blockquote>«Jeg skal ha en vanskelig samtale og vil møte den på en annen måte enn før.»</blockquote>
+      <blockquote>Eller: «Ingenting er galt. Jeg vil bare stoppe opp før månedene løper av gårde.»</blockquote>
+    </div>
+    <p class="center lead">Du trenger ikke gjøre deg selv til et nytt prosjekt for å bruke medlemskapet.</p>
+  </div>
+</section>
+
+<!-- ONE MONTH -->
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">Et eksempel</p>
+      <h2>Slik kan én måned se ut</h2>
+      <p>Tenk at du gradvis jobber mer igjen. Det går fint. Faktisk bedre enn du fryktet.</p>
+      <p>Så begynner små ting å endre seg. Du tar færre pauser. Du svarer på jobbting litt senere på kvelden. Du sier ja litt raskere.</p>
+      <p><strong>Ikke dramatisk. Men du kjenner igjen retningen.</strong></p>
+    </div>
+    <div class="month">
+      <p>I coaching-samtalen tar du med akkurat det. Vi spør:</p>
+      <ul class="qs">
+        <li>Er dette en travel periode som går over?</li>
+        <li>Er den gamle strategien på vei tilbake?</li>
+        <li>Trenger du en konkret grense?</li>
+        <li>Eller trenger du bare å akseptere at denne uka er krevende?</li>
+      </ul>
+      <p>I livesendingen går vi i dybden på ett tema og mediterer sammen. Og dukker det opp et spørsmål sent en kveld, kan du spørre Ennea med en gang.</p>
+      <p>Et dårlig øyeblikk betyr ikke at du er tilbake på start.</p>
+      <p>Det er forskjell på å reagere på hvert signal og å forstå hva signalet betyr. Den forskjellen utforsker vi sammen.</p>
+      <p style="margin:0">Er det en rolig måned? Da får den være rolig.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+  <div class="wrap">
+    <div class="narrow center" style="margin:0 auto">
+      <span class="star-div" aria-hidden="true"></span>
+      <h2>Fra deltakere i Fra stress til ro</h2>
+    </div>
+    <div class="tms">
+      <figure class="tm"><img src="img/anne-schei.jpg" alt="Anne Schei" width="160" height="160" loading="lazy"><blockquote>«Jeg finner hver dag litt tid til å hente meg inn. Legger vekk mobilen, gjør én ting av gangen, sier ikke ja til alt.»</blockquote><figcaption>Anne Schei</figcaption></figure>
+      <figure class="tm"><blockquote>«I dag kjenner jeg på mer ro og tilstedeværelse. Jeg øver meg fortsatt på å senke skuldrene, sette grenser og gi meg selv lov til å bare være. Når man har levd med de samme mønstrene i mange år, tar det tid å endre dem. Men nå ser jeg dem tydeligere, og det gjør at jeg kan ta andre valg.»</blockquote><figcaption>Therese</figcaption></figure>
+      <figure class="tm"><img src="img/cecilie-liland.jpg" alt="Cecilie Liland" width="160" height="160" loading="lazy"><blockquote>«Jeg kjenner ikke like mye på dårlig samvittighet når jeg vet at jeg må sette meg selv først. Jeg føler meg bedre rustet til å tørre å ta plassen jeg faktisk fortjener.»</blockquote><figcaption>Cecilie Liland</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- BONUS -->
+
+
+<!-- PRICES -->
+<section id="priser" class="stars">
+  <div class="wrap">
+    <div class="narrow center" style="margin:0 auto">
+      <span class="star-div" aria-hidden="true"></span>
+      <h2 class="eb">Lavere pris frem til fredag 15. januar kl. 23.59</h2>
+      <h2 class="reg">Velg medlemskapet som passer deg</h2>
+      <p class="forever eb">Lavere pris, <strong>så lenge du er medlem</strong></p>
+      <p class="lead eb">Fordi du har gått programmet og vært med på samlingen, får du en lavere pris enn ordinær pris. Prisen gjelder ikke bare første måned. Den gjelder <strong>så lenge du er medlem</strong>. Velg det som passer deg nå.</p>
+    </div>
+    <div class="prices">
+      <article class="price">
+        <h3>Månedlig</h3>
+        <span class="old eb">3 990 kr per måned</span><span class="tag10 eb">Lavere pris så lenge du er medlem</span>
+        <p class="new eb">3 790 kr <span class="per">per måned</span></p>
+        <p class="new reg">3 990 kr <span class="per">per måned</span></p>
+        <p>For deg som vil ha størst mulig fleksibilitet og ta én måned av gangen.</p>
+        <div class="pay">
+          <a class="btn ghost eb" href="#ny-betalingslenke">Betal med kort</a><a class="btn ghost reg" href="https://www.detlillepusterommet.no/offers/bj8NZaTS/checkout">Betal med kort</a>
+          <a class="vipps eb" href="#ny-betalingslenke" aria-label="Betal med Vipps, månedlig"><img src="https://app.edpay.co/buttons/vipps_betal.png" alt="Betal med Vipps" loading="lazy"></a><a class="vipps reg" href="https://app.edpay.no/offer/119/11902/vipps-mobilepay" aria-label="Betal med Vipps, månedlig"><img src="https://app.edpay.co/buttons/vipps_betal.png" alt="Betal med Vipps" loading="lazy"></a>
+          <p class="fine">Fornyes automatisk hver måned til du sier opp. Neste betaling, <span class="eb">3 790 kr</span><span class="reg">3 990 kr</span>, trekkes automatisk. Ved kjøp godtar du <a href="https://www.detlillepusterommet.no/kjopsvilkar-medlemskapet" target="_blank" rel="noopener">kjøpsvilkårene</a>.</p>
+        </div>
+      </article>
+      <article class="price">
+        <h3>6 måneder</h3>
+        <span class="old eb">20 990 kr</span><span class="tag10 eb">Lavere pris så lenge du er medlem</span>
+        <p class="new eb">19 990 kr <span class="per">for 6 måneder</span></p>
+        <p class="new reg">20 990 kr <span class="per">for 6 måneder</span></p>
+        <p>For deg som vil ha en tydelig periode med struktur etter programmet.</p>
+        <p class="per eb">Det tilsvarer ca. 3 332 kr per måned.</p><p class="per reg">Det tilsvarer ca. 3 498 kr per måned.</p>
+        <div class="pay">
+          <a class="btn ghost eb" href="#ny-betalingslenke">Betal med kort</a><a class="btn ghost reg" href="https://www.detlillepusterommet.no/offers/BFZTzMr5/checkout">Betal med kort</a>
+          <a class="vipps eb" href="#ny-betalingslenke" aria-label="Betal med Vipps, 6 måneder"><img src="https://app.edpay.co/buttons/vipps_betal.png" alt="Betal med Vipps" loading="lazy"></a><a class="vipps reg" href="https://app.edpay.no/offer/119/11900/vipps-mobilepay" aria-label="Betal med Vipps, 6 måneder"><img src="https://app.edpay.co/buttons/vipps_betal.png" alt="Betal med Vipps" loading="lazy"></a>
+          <p class="fine">Fornyes automatisk hver 6. måned til du sier opp. Neste betaling, <span class="eb">19 990 kr</span><span class="reg">20 990 kr</span>, trekkes automatisk. Ved kjøp godtar du <a href="https://www.detlillepusterommet.no/kjopsvilkar-medlemskapet" target="_blank" rel="noopener">kjøpsvilkårene</a>.</p>
+        </div>
+      </article>
+      <article class="price best">
+        <span class="badge">Laveste månedspris</span>
+        <h3>12 måneder</h3>
+        <span class="old eb">39 900 kr</span><span class="tag10 eb">Lavere pris så lenge du er medlem</span>
+        <p class="new eb">37 900 kr <span class="per">for 12 måneder</span></p>
+        <p class="new reg">39 900 kr <span class="per">for 12 måneder</span></p>
+        <p>For deg som vil ha medlemskapet gjennom et helt år, og den laveste månedsprisen.</p>
+        <p class="per"><span class="eb">Det tilsvarer 3 158 kr per måned.</span><span class="reg">Det tilsvarer 3 325 kr per måned.</span> Et helt år betyr at medlemskapet kan følge deg gjennom flere sesonger: perioder der ting flyter, perioder med mer press, nye valg og nye situasjoner.</p>
+        <div class="pay">
+          <a class="btn eb" href="#ny-betalingslenke">Betal med kort</a><a class="btn reg" href="https://www.detlillepusterommet.no/offers/E2L2Fjzn/checkout">Betal med kort</a>
+          <a class="vipps eb" href="#ny-betalingslenke" aria-label="Betal med Vipps, 12 måneder"><img src="https://app.edpay.co/buttons/vipps_betal.png" alt="Betal med Vipps" loading="lazy"></a><a class="vipps reg" href="https://app.edpay.no/offer/119/11898/vipps-mobilepay" aria-label="Betal med Vipps, 12 måneder"><img src="https://app.edpay.co/buttons/vipps_betal.png" alt="Betal med Vipps" loading="lazy"></a>
+          <p class="fine">Fornyes automatisk hver 12. måned til du sier opp. Neste betaling, <span class="eb">37 900 kr</span><span class="reg">39 900 kr</span>, trekkes automatisk. Ved kjøp godtar du <a href="https://www.detlillepusterommet.no/kjopsvilkar-medlemskapet" target="_blank" rel="noopener">kjøpsvilkårene</a>.</p>
+        </div>
+      </article>
+    </div>
+    <div class="incl narrow" style="margin:0 auto">
+      <p><strong>Alle tre inkluderer:</strong></p>
+      <ul class="ticks">
+        <li>Gruppecoaching og en livesending med meditasjon hver måned, begge med Maren</li>
+        <li>Fellesskapet</li>
+        <li>Det nye Fra stress til ro, med videoer for din Enneagramtype</li>
+        <li>Ennea, AI-boten som svarer deg døgnet rundt</li>
+      </ul>
+      <p style="margin:0"><span class="eb">Meld deg på innen fredag 15. januar kl. 23.59, så beholder du den lave prisen så lenge du er medlem. Etter fristen gjelder ordinær pris.</span> Du kan si opp når som helst.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ALTERNATIVES -->
+<section class="band">
+  <div class="wrap narrow">
+    <h2 class="center">Hva er alternativene?</h2>
+    <div class="opts">
+      <div><strong>Du kan avslutte her og fortsette på egen hånd.</strong><br>Det er et helt reelt og godt valg. Du har verktøy du kan bruke videre uten å kjøpe noe mer.</div>
+      <div><strong>Du kan bruke individuell coaching når behovet oppstår.</strong><br>Fire 1-til-1-samtaler koster 10 800 kr, og du tar én samtale om gangen.</div>
+      <div><strong>Eller du kan velge en lettere struktur over tid.</strong><br>Medlemskapet gir deg løpende coaching, sparring og fellesskap, med en fast rytme hver måned. Ikke for å holde deg «på sporet», men for å ha et sted å stoppe opp mens det du har lært blir en naturlig del av hverdagen.</div>
+    </div>
+    <p class="center"><a class="btn" href="#priser">Bli med i medlemskapet</a></p>
+  </div>
+</section>
+
+<!-- OBJECTION + WHY -->
+<section>
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">Hvis du kjenner på dette</p>
+      <h2>«Jeg tror egentlig jeg trenger en pause»</h2>
+      <p>Det kan godt hende.</p>
+      <p>Og jeg har ikke lyst til å gjøre behovet ditt for pause om til et nytt «mønster» du skal jobbe med. Noen ganger trenger vi rett og slett mindre. Det er helt greit.</p>
+      <p>Derfor er medlemskapet ikke laget som et nytt prosjekt du skal holde tritt med.</p>
+      <ul class="ticks">
+        <li>Det finnes ingen modul du kan bli hengende etter i.</li>
+        <li>Ingen lekser.</li>
+        <li>Ingen plan som sier hvor du burde være.</li>
+      </ul>
+      <p><strong>Programmet hadde en retning du skulle følge. I medlemskapet følger vi livet ditt.</strong></p>
+      <p>Hvis du trenger en rolig måned, får den være rolig. Hvis noe viktig dukker opp, har du et sted å ta det med. Og hvis du bare vil stoppe opp og kjenne etter, er det også nok.</p>
+    </div>
+    <div>
+      <h3>Derfor laget jeg medlemskapet</h3>
+      <p>Jeg syntes ikke det riktige svaret på «Hva gjør jeg nå som jeg er ferdig?» var «Her er et nytt kurs».</p>
+      <p>Du trenger ikke enda en ting å komme deg gjennom. Jeg ville heller lage et rom som er der mens livet fortsetter. Et sted der du ikke trenger å følge en plan, men kan komme og si: «Dette er det som skjer akkurat nå.»</p>
+      <p>Og så ser vi derfra. Det er hele tanken.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY FIRST -->
+
+
+<!-- FAQ -->
+<section>
+  <div class="wrap narrow faq">
+    <h2 class="center">Ofte stilte spørsmål</h2>
+    <details><summary>Er dette et nytt kurs?</summary><p>Nei. Det er ingen ny modulrekke eller pensumplan. Medlemskapet er coaching, sparring og fellesskap rundt livet du lever etter programmet. «Fra stress til ro» har også fått en betydelig oppgradering med bl.a. videoer og coaching spesifikke for din Enneagramtype.</p></details>
+    <details><summary>Betyr dette at programmet ikke var nok?</summary><p>Nei. Programmet er komplett. Medlemskapet er et tilbud for deg som vil ha litt struktur rundt tiden etterpå. Du trenger det ikke for å lykkes.</p></details>
+    <details><summary>Jeg er ikke helt ferdig med programmet ennå. Kan jeg bli med nå?</summary><p>Ja. Du kan bli med nå<span class="eb"> og sikre deg den lavere prisen</span>. Medlemskapet ditt starter først når du er ferdig med programmet.</p></details>
+    <details><summary>Hva får jeg hver måned?</summary><p>En coaching-samtale med meg i gruppe, og en livesending med meditasjon der vi går i dybden på ett tema. I tillegg fellesskapet, det nye Fra stress til ro og Ennea, som svarer deg døgnet rundt.</p></details>
+    <details><summary>Hvor lenge har jeg tilgang til det nye kurset?</summary><p>Så lenge du er medlem. Det gjelder også Enneagram-videoene for din type og Ennea.</p></details>
+    <details><summary>Må jeg ta det nye kurset fra start?</summary><p>Nei. Du bruker det i ditt eget tempo, og henter frem det som er relevant for deg når du trenger det.</p></details>
+    <details><summary>Hva hvis jeg vil tenke mindre på selvutvikling en stund?</summary><p>Det er helt greit. Medlemskapet krever ikke at du hele tiden jobber med deg selv. Noen ganger er det viktigste å leve.</p></details>
+    <details><summary>Hvilket alternativ bør jeg velge?</summary><p>Månedlig passer hvis du vil ta én måned av gangen. Seks måneder passer hvis du vil ha en tydelig periode etter programmet. Tolv måneder passer hvis du vil ha et fast sted gjennom et helt år, og den laveste månedsprisen.</p></details>
+    <details class="eb"><summary>Hva skjer etter fredag 15. januar?</summary><p>Melder du deg på innen fredag 15. januar kl. 23.59, beholder du den lavere prisen så lenge du er medlem. Etter fristen gjelder ordinær pris: 3 990 kr per måned, 20 990 kr for 6 måneder eller 39 900 kr for 12 måneder.</p></details>
+    <details><summary>Kan jeg si opp?</summary><p>Ja, du kan si opp når som helst.</p></details>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="closing">
+  <div class="wrap narrow center">
+    <span class="star-div" aria-hidden="true"></span>
+    <h2>Fra meg til deg</h2>
+    <p>Du har gjort et stort arbeid. Det vil jeg ikke at medlemskapet skal ta fra deg.</p>
+    <p>Dette er ikke «det du egentlig skulle gjøre etter programmet». Det er et tilbud. En mulighet.</p>
+    <p>For deg som kjenner at du ikke trenger mer undervisning, men at et rolig rom for coaching, sparring og fellesskap ville vært godt mens det nye får bli en naturlig del av livet.</p>
+    <p>Hvis det er der du er, ville jeg likt å ha deg med.</p>
+    <p>Ta vare på deg selv.</p>
+    <p class="sig">Klem fra Maren</p>
+    <a class="btn" href="#priser">Bli med i medlemskapet</a>
+    <p class="micro eb">Lavere pris så lenge du er medlem, frem til fredag 15. januar kl. 23.59.</p>
+  </div>
+</section>
+
+</main>
+<script>
+/* Offer ends Friday 15 January 2027 23:59 Oslo time. ?state=after previews the page afterwards. */
+(function(){
+  var end=Date.parse('2027-01-16T00:00:00+01:00'),q=new URLSearchParams(location.search).get('state');
+  function upd(){var over=q?q==='after':Date.now()>=end;document.documentElement.classList.toggle('eb-over',over)}
+  upd();setInterval(upd,15000);
+})();
+</script>
+<footer>Det lille pusterommet · Utkast til gjennomlesning. Betalingsknappene for den lavere prisen får nye lenker når tilbudene er satt opp. Se siden etter fristen med ?state=after</footer>
+
+</body>
+</html>
