@@ -20,10 +20,9 @@
           <div class="field"><label for="fn">Fornavn</label><input id="fn" name="fn" autocomplete="given-name" required aria-describedby="fn-e"><p class="err" id="fn-e"></p></div>
           <div class="field"><label for="em">E-post</label><input id="em" name="em" type="email" autocomplete="email" required aria-describedby="em-e"><p class="err" id="em-e"></p></div>
         </div>
-        <label class="check"><input type="checkbox" id="sms" name="sms" aria-controls="tel-wrap" aria-expanded="false"><span>Send meg en påminnelse på SMS også</span></label>
-        <div class="field" id="tel-wrap" hidden><label for="tel">Mobilnummer</label><input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="tel-e"><p class="err" id="tel-e"></p></div>
+        <div class="field"><label for="tel">Mobilnummer <span class="opt">(for påminnelse på SMS)</span></label><input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="tel-e"><p class="err" id="tel-e"></p></div>
         <button class="ny-btn" type="submit">Send meg kartet</button>
-        <p class="fine">Kartet og Zoom-lenken kommer på e-post med en gang. Forhåndsvisning: skjemaet sender ingenting.</p>
+        <p class="fine">Ved å melde deg på sier du ja til e-post og SMS fra meg. Du kan melde deg av når du vil.</p>
       </form>
     </div>
   </div>
@@ -103,15 +102,14 @@
     d.textContent=Math.floor(ms/864e5);h.textContent=two(Math.floor(ms%864e5/36e5));m.textContent=two(Math.floor(ms%36e5/6e4));
   }
   tick();setInterval(tick,3e4);
-  var f=document.getElementById('f'),sms=document.getElementById('sms'),tw=document.getElementById('tel-wrap');
-  sms.addEventListener('change',function(){tw.hidden=!sms.checked;sms.setAttribute('aria-expanded',sms.checked);if(sms.checked)f.tel.focus()});
+  var f=document.getElementById('f');
   function bad(id,msg){var i=document.getElementById(id),e=document.getElementById(id+'-e');i.setAttribute('aria-invalid',msg?'true':'false');e.textContent=msg||'';return !!msg}
   ['fn','em','tel'].forEach(function(id){document.getElementById(id).addEventListener('blur',function(){if(this.getAttribute('aria-invalid')==='true')check()})});
   function check(){
     var fn=f.fn.value.trim(),em=f.em.value.trim(),tel=f.tel.value.replace(/\s/g,'');
     var x=bad('fn',fn?'':'Skriv fornavnet ditt.');
     x=bad('em',/^\S+@\S+\.\S+$/.test(em)?'':'Skriv en gyldig e-postadresse.')||x;
-    x=bad('tel',sms.checked&&!/^\+?\d{8,12}$/.test(tel)?'Skriv mobilnummeret ditt, så får du SMS.':'')||x;
+    x=bad('tel',tel&&!/^\+?\d{8,12}$/.test(tel)?'Sjekk mobilnummeret, 8 sifre.':'')||x;
     return x;
   }
   f.addEventListener('submit',function(ev){

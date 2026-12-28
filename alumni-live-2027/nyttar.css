@@ -106,3 +106,5 @@
 .ny-letter .sig{font:italic 500 1.6rem var(--serif);color:var(--ny-ink);margin:var(--s3) 0}
 
 @media(prefers-reduced-motion:reduce){.ny *{transition:none!important}}
+.ny .field .opt{font-weight:400;color:var(--ny-muted)}
+.ny-form .fine{text-align:center}
