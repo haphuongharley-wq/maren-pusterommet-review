@@ -1,0 +1,108 @@
+/* Sign-up page, New Year direction: a quiet snowy January morning.
+   Snow-white cool background, navy ink, gold only for small accents,
+   one dark band for the countdown (the "midnight" moment). */
+.ny{
+  --ny-bg:#F3F6F9; --ny-paper:#fff; --ny-ink:#142340; --ny-text:#2a3447; --ny-muted:#4e5a6e;
+  --ny-line:#dde3ec; --ny-field:#c9d1dd; --ny-gold:#AB9461; --ny-gold-t:#74602f; --ny-gold-l:#d8c79c;
+  --ny-night:#0f1b33; --ny-r:10px; --ny-ease:cubic-bezier(.22,1,.36,1);
+  --s1:8px; --s2:16px; --s3:24px; --s4:40px; --s5:64px; --s6:clamp(72px,10vw,128px);
+  background:var(--ny-bg); color:var(--ny-text);
+}
+.ny main{display:block}
+.ny h1,.ny h2,.ny h3{font-family:var(--serif);color:var(--ny-ink);font-weight:600;letter-spacing:-.01em;margin:0}
+.ny h2{font-size:clamp(2.1rem,4.4vw,3.2rem);line-height:1.05}
+.ny h3{font-size:1.55rem;line-height:1.15}
+.ny :where(p){margin:0}
+.ny-wrap{max-width:1120px;margin:0 auto;padding:0 var(--s3)}
+
+/* Hero */
+.ny-hero{position:relative;overflow:hidden}
+.ny-photo{height:clamp(300px,62vw,420px);margin:0}
+.ny-photo img{width:100%;height:100%;object-fit:cover;object-position:62% 22%;display:block;
+  -webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent);mask-image:linear-gradient(to bottom,#000 55%,transparent)}
+.ny-copy{position:relative;max-width:580px;padding:0 0 var(--s5);margin-top:calc(-1 * var(--s5))}
+.ny-kicker{font:italic 500 1.35rem/1.3 var(--serif);color:var(--ny-gold-t);margin-bottom:var(--s1)}
+.ny [hidden]{display:none!important}
+.ny h1{font-size:clamp(2.9rem,7.2vw,4.9rem);line-height:1}
+.ny h1 .t{white-space:nowrap}
+.ny h1 span{display:block}
+.ny h1 span+span{font-style:italic;font-weight:500;color:var(--ny-gold-t)}
+.ny-lead{font-size:1.15rem;line-height:1.6;margin-top:var(--s4);color:var(--ny-text)}
+.ny-when{margin-top:var(--s2);color:var(--ny-muted)}
+.ny-when b{color:var(--ny-ink)}
+@media(min-width:900px){
+  .ny-hero{min-height:min(760px,calc(100dvh - 60px));display:flex;align-items:center}
+  .ny-photo{position:absolute;inset:0 0 0 auto;width:54%;height:100%}
+  .ny-photo img{object-position:70% 20%;
+    -webkit-mask-image:linear-gradient(to right,transparent 0,#000 38%);mask-image:linear-gradient(to right,transparent 0,#000 38%)}
+  .ny-hero .ny-wrap{width:100%}
+  .ny-copy{margin-top:0;padding:var(--s5) 0}
+}
+
+/* Form */
+.ny-form{margin-top:var(--s4);display:grid;gap:var(--s2)}
+.ny-row{display:grid;gap:var(--s2)}
+@media(min-width:560px){.ny-row{grid-template-columns:1fr 1fr}}
+.ny .field{display:grid;gap:6px;margin:0}
+.ny .field label{font:600 .9rem var(--sans);color:var(--ny-ink)}
+.ny .field input{min-height:52px;padding:0 14px;border:1px solid var(--ny-field);border-radius:var(--ny-r);background:var(--ny-paper);
+  font:400 1rem var(--sans);color:var(--ny-ink);transition:border-color .2s var(--ny-ease),box-shadow .2s var(--ny-ease)}
+.ny .field input:hover{border-color:#a9b4c4}
+.ny .field input:focus{outline:none;border-color:var(--ny-ink);box-shadow:0 0 0 3px rgba(171,148,97,.45)}
+.ny .field input[aria-invalid="true"]{border-color:#b3261e}
+.ny .err{color:#b3261e;font-size:.85rem}
+.ny .err:empty{display:none}
+.ny .check{display:flex;align-items:center;gap:12px;min-height:44px;margin:0;font-size:.95rem;color:var(--ny-text);cursor:pointer}
+.ny .check input{width:22px;height:22px;margin:0;accent-color:var(--ny-ink);flex:none}
+.ny-btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 32px;border:0;border-radius:var(--ny-r);
+  background:var(--ny-ink);color:#fff;font:600 1.02rem var(--sans);text-decoration:none;cursor:pointer;
+  transition:transform .2s var(--ny-ease),background-color .2s var(--ny-ease)}
+.ny-btn:hover{background:#22365d;transform:translateY(-2px)}
+.ny-btn:active{transform:translateY(1px)}
+.ny-btn:focus-visible,.ny .check input:focus-visible{outline:3px solid var(--ny-gold);outline-offset:3px}
+.ny-btn:disabled{opacity:.65;cursor:progress;transform:none}
+.ny-form .ny-btn{width:100%}
+.ny .fine{font-size:.85rem;color:var(--ny-muted)}
+
+/* Countdown band */
+.ny-count{background:var(--ny-night);color:#dfe5f0;padding:var(--s6) 0;text-align:center}
+.ny-count h2{color:#fff;font-size:clamp(1.7rem,3.4vw,2.4rem)}
+.clock{display:flex;justify-content:center;margin:var(--s4) 0 var(--s3)}
+.clock div{display:grid;justify-items:center;padding:0 clamp(16px,4vw,48px)}
+.clock div+div{border-left:1px solid rgba(216,199,156,.3)}
+.clock b{font:500 clamp(3.6rem,11vw,7.5rem)/1 var(--serif);color:#fff;font-variant-numeric:lining-nums tabular-nums}
+.clock span{margin-top:var(--s1);font-size:.9rem;color:var(--ny-gold-l)}
+.ny-count-note{max-width:36em;margin:0 auto;line-height:1.6}
+.ny-count-note b{color:#fff}
+
+/* Sections */
+.ny-sec{padding:var(--s6) 0}
+.ny-sec+.ny-sec{border-top:1px solid var(--ny-line)}
+.ny-steps{list-style:none;padding:0;margin:var(--s4) 0 0;display:grid;gap:var(--s4)}
+@media(min-width:760px){.ny-steps{grid-template-columns:repeat(3,1fr);gap:var(--s5)}}
+.ny-steps .n{display:block;font:italic 500 3.4rem/1 var(--serif);color:var(--ny-gold-t);margin-bottom:var(--s2)}
+.ny-steps p{margin-top:var(--s1);color:var(--ny-muted);line-height:1.6}
+
+.ny-split{display:grid;gap:var(--s5);align-items:center}
+@media(min-width:880px){.ny-split{grid-template-columns:1fr 1fr}}
+.ny-map{background:var(--ny-paper)}
+.ny-fig svg{width:100%;max-width:420px;height:auto;display:block;margin:0 auto}
+.ny-fig p{text-align:center;font-size:.9rem;color:var(--ny-muted);margin-top:var(--s2)}
+.ny-intro{margin-top:var(--s2);font-size:1.1rem;line-height:1.6}
+.ny-dl{margin:var(--s3) 0 0}
+.ny-dl div{padding:var(--s2) 0;border-top:1px solid var(--ny-line)}
+.ny-dl div:last-child{border-bottom:1px solid var(--ny-line)}
+.ny-dl dt{font:600 1.35rem var(--serif);color:var(--ny-ink)}
+.ny-dl dd{margin:2px 0 0;color:var(--ny-muted);line-height:1.55}
+
+.ny-time{list-style:none;padding:0;margin:var(--s4) 0 0;max-width:760px}
+.ny-time li{display:grid;grid-template-columns:84px 1fr;gap:var(--s3);padding:var(--s3) 0;border-top:1px solid var(--ny-line)}
+.ny-time li:last-child{border-bottom:1px solid var(--ny-line)}
+.ny-time time{font:500 1.6rem/1.1 var(--serif);color:var(--ny-gold-t);font-variant-numeric:lining-nums}
+.ny-time p{margin-top:4px;color:var(--ny-muted);line-height:1.55}
+
+.ny-letter img{width:100%;max-width:460px;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:var(--ny-r);display:block}
+.ny-letter p{margin-top:var(--s2);font-size:1.1rem;line-height:1.65}
+.ny-letter .sig{font:italic 500 1.6rem var(--serif);color:var(--ny-ink);margin:var(--s3) 0}
+
+@media(prefers-reduced-motion:reduce){.ny *{transition:none!important}}

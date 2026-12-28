@@ -3,109 +3,122 @@
 <meta name="robots" content="noindex,nofollow"><title>Ditt Ennea-kart for 2027 · påmelding (utkast)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="review.css"><link rel="stylesheet" href="site.css"></head>
-<body class="lp"><nav class="topnav" aria-label="Sider"><a href="index.html">Planen</a><a href="pamelding.html" class="on" aria-current="page">Påmelding</a><a href="takk.html">Takkesiden</a><a href="kart.html">Kartet</a><a href="e-poster.html">E-post og SMS</a><a href="salgsside.html">Salgssiden</a></nav>
+<link rel="stylesheet" href="review.css"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="nyttar.css"></head>
+<body class="ny"><nav class="topnav" aria-label="Sider"><a href="index.html">Planen</a><a href="pamelding.html" class="on" aria-current="page">Påmelding</a><a href="takk.html">Takkesiden</a><a href="kart.html">Kartet</a><a href="e-poster.html">E-post og SMS</a><a href="salgsside.html">Salgssiden</a></nav>
 <main>
-<section class="lp-hero">
-  <div class="lp-grid hero2">
-    <div class="hero-text">
-      <p class="eyebrow">En personlig invitasjon fra Maren</p>
-      <h1>Ditt Ennea-kart <em>for 2027</em></h1>
-      <p class="sub">Du har gått programmet med meg, og du kjenner typen din. Derfor har jeg laget dette kartet bare til deg som har vært med. Det viser hvor du sklir når presset øker, og veien tilbake. Og så har jeg så lyst til å se deg igjen.</p>
-      <ul class="when-row"><li>Tirsdag 12. januar</li><li>Kl. 12 til 13</li><li>På Zoom</li><li>Gratis</li></ul>
-      <div class="urgent" aria-live="polite">
-        <p><b id="cd">Vi møtes tirsdag 12. januar kl. 12.</b><span>Bare én gang, direkte.</span></p>
-        <p><b>Bare 2 får coaching direkte.</b><span>Meld deg på, så får du vite hvordan du kan bli en av dem.</span></p>
-      </div>
-    </div>
-    <div class="hero-side">
-      <figure class="hero-photo"><img src="img/maren-vinter.jpg" alt="Maren Kvalvaag-Toven smiler, ute i et vinterlandskap" width="800" height="800" fetchpriority="high"></figure>
-      <form class="form-card" id="f" action="takk.html" novalidate>
-        <h2>Få kartet ditt nå</h2>
-        <p class="hint">Kartet kommer på e-post med en gang, sammen med Zoom-lenken.</p>
-        <div class="field"><label for="fn">Fornavn</label><input id="fn" name="fn" autocomplete="given-name" required aria-describedby="fn-e"><p class="err" id="fn-e"></p></div>
-        <div class="field"><label for="em">E-post</label><input id="em" name="em" type="email" autocomplete="email" required aria-describedby="em-e"><p class="err" id="em-e"></p></div>
-        <div class="field"><label for="tel">Mobilnummer <span style="font-weight:400;color:var(--slate)">(valgfritt)</span></label><input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="tel-e"><p class="err" id="tel-e"></p></div>
-        <label class="check"><input type="checkbox" id="sms" name="sms"><span>Ja, send meg påminnelser på SMS</span></label>
-        <button class="btn" type="submit">Send meg kartet</button>
-        <p class="fine">Du kan melde deg av når du vil. Skjemaet i forhåndsvisningen sender ingenting, det går bare videre til takkesiden.</p>
+<section class="ny-hero">
+  <div class="ny-photo" aria-hidden="true"><img src="img/maren-vinter.jpg" alt="" width="800" height="800" fetchpriority="high"></div>
+  <div class="ny-wrap">
+    <div class="ny-copy">
+      <p class="ny-kicker">En personlig invitasjon fra Maren</p>
+      <h1><span class="t">Ditt Ennea-kart</span> <span>for 2027</span></h1>
+      <p class="ny-lead">Du har gått programmet med meg, og du kjenner typen din. Dette kartet har jeg laget bare til deg som har vært med. Og så har jeg så lyst til å se deg igjen.</p>
+      <p class="ny-when"><b>Tirsdag 12. januar kl. 12</b> · en time på Zoom · gratis</p>
+
+      <form class="ny-form" id="f" action="takk.html" novalidate>
+        <div class="ny-row">
+          <div class="field"><label for="fn">Fornavn</label><input id="fn" name="fn" autocomplete="given-name" required aria-describedby="fn-e"><p class="err" id="fn-e"></p></div>
+          <div class="field"><label for="em">E-post</label><input id="em" name="em" type="email" autocomplete="email" required aria-describedby="em-e"><p class="err" id="em-e"></p></div>
+        </div>
+        <label class="check"><input type="checkbox" id="sms" name="sms" aria-controls="tel-wrap" aria-expanded="false"><span>Send meg en påminnelse på SMS også</span></label>
+        <div class="field" id="tel-wrap" hidden><label for="tel">Mobilnummer</label><input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="tel-e"><p class="err" id="tel-e"></p></div>
+        <button class="ny-btn" type="submit">Send meg kartet</button>
+        <p class="fine">Kartet og Zoom-lenken kommer på e-post med en gang. Forhåndsvisning: skjemaet sender ingenting.</p>
       </form>
     </div>
   </div>
 </section>
 
-<section class="lp-sec">
-  <h2>Slik fungerer det</h2>
-  <ol class="how">
-    <li><b>Meld deg på</b><span>Fornavn og e-post. Det tar ti sekunder.</span></li>
-    <li><b>Les siden din</b><span>Kartet kommer på e-post med en gang. Finn siden for typen din. Den tar fem minutter å lese.</span></li>
-    <li><b>Møt meg på Zoom</b><span>Tirsdag 12. januar kl. 12. Ta med kartet og en penn. Du velger selv om du vil ha kameraet på.</span></li>
-  </ol>
+<section class="ny-count" aria-labelledby="cd-h">
+  <div class="ny-wrap">
+    <h2 id="cd-h">Vi møtes bare én gang, direkte</h2>
+    <div class="clock" id="clock" aria-live="polite">
+      <div><b id="cd-d">–</b><span>dager</span></div>
+      <div><b id="cd-h2">–</b><span>timer</span></div>
+      <div><b id="cd-m">–</b><span>minutter</span></div>
+    </div>
+    <p class="ny-count-note">til tirsdag 12. januar kl. 12. <b>Bare to får coaching direkte</b> med meg den dagen. Meld deg på, så får du vite hvordan du kan bli en av dem.</p>
+  </div>
 </section>
 
-<section class="band2"><div class="lp-sec">
-  <div class="lp-two">
+<section class="ny-sec">
+  <div class="ny-wrap">
+    <h2>Slik fungerer det</h2>
+    <ol class="ny-steps">
+      <li><span class="n">1</span><h3>Meld deg på</h3><p>Fornavn og e-post. Det tar ti sekunder.</p></li>
+      <li><span class="n">2</span><h3>Les siden din</h3><p>Kartet kommer med en gang. Finn typen din. Fem minutters lesing.</p></li>
+      <li><span class="n">3</span><h3>Møt meg på Zoom</h3><p>Tirsdag 12. januar kl. 12. Ta med kartet og en penn. Kamera er valgfritt.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="ny-sec ny-map">
+  <div class="ny-wrap ny-split">
+    <div class="ny-fig"><svg class="ennea" viewBox="0 0 240 240" role="img" aria-label="Enneagrammet med piler mot presspunktene"><defs><marker id="ah0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs><circle class="ring" cx="120" cy="120" r="100"/><line class="base" x1="181.3" y1="60.1" x2="157.2" y2="197.2" marker-end="url(#ah0)"/><line class="base" x1="202.5" y1="96.8" x2="71.7" y2="49.2" marker-end="url(#ah0)"/><line class="base" x1="198.1" y1="155.3" x2="128.5" y2="34.7" marker-end="url(#ah0)"/><line class="base" x1="162.7" y1="199.2" x2="210.0" y2="117.4" marker-end="url(#ah0)"/><line class="base" x1="77.3" y1="199.2" x2="30.0" y2="117.4" marker-end="url(#ah0)"/><line class="base" x1="50.4" y1="170.0" x2="189.6" y2="170.0" marker-end="url(#ah0)"/><line class="base" x1="37.5" y1="96.8" x2="168.3" y2="49.2" marker-end="url(#ah0)"/><line class="base" x1="58.7" y1="60.1" x2="82.8" y2="197.2" marker-end="url(#ah0)"/><line class="base" x1="111.5" y1="34.7" x2="41.9" y2="155.3" marker-end="url(#ah0)"/><g class="dot"><circle cx="184.3" cy="43.4" r="14"/><text x="184.3" y="48.4" text-anchor="middle">1</text></g><g class="dot"><circle cx="218.5" cy="102.6" r="14"/><text x="218.5" y="107.6" text-anchor="middle">2</text></g><g class="dot"><circle cx="206.6" cy="170.0" r="14"/><text x="206.6" y="175.0" text-anchor="middle">3</text></g><g class="dot"><circle cx="154.2" cy="214.0" r="14"/><text x="154.2" y="219.0" text-anchor="middle">4</text></g><g class="dot"><circle cx="85.8" cy="214.0" r="14"/><text x="85.8" y="219.0" text-anchor="middle">5</text></g><g class="dot"><circle cx="33.4" cy="170.0" r="14"/><text x="33.4" y="175.0" text-anchor="middle">6</text></g><g class="dot"><circle cx="21.5" cy="102.6" r="14"/><text x="21.5" y="107.6" text-anchor="middle">7</text></g><g class="dot"><circle cx="55.7" cy="43.4" r="14"/><text x="55.7" y="48.4" text-anchor="middle">8</text></g><g class="dot"><circle cx="120.0" cy="20.0" r="14"/><text x="120.0" y="25.0" text-anchor="middle">9</text></g></svg><p>Pilene viser hvor hver type går når presset øker. Motsatt vei er veien tilbake.</p></div>
     <div>
       <h2>Hva står på siden din?</h2>
-      <p>Januar er måneden da de gamle mønstrene kommer snikende tilbake. Kartet hjelper deg å se dem tidlig, før de tar over.</p>
-      <dl class="plain">
+      <p class="ny-intro">Januar er måneden da de gamle mønstrene sniker seg tilbake. Kartet hjelper deg å se dem tidlig.</p>
+      <dl class="ny-dl">
         <div><dt>Tegnene</dt><dd>De små signalene på at du er på vei inn i stress.</dd></div>
-        <div><dt>Der du havner</dt><dd>Hva du gjør når presset blir for stort. Det kaller jeg presspunktet ditt.</dd></div>
-        <div><dt>Veien tilbake</dt><dd>Hva som gjør deg trygg igjen. Det er trygghetspunktet ditt.</dd></div>
+        <div><dt>Der du havner</dt><dd>Hva du gjør når presset blir for stort: presspunktet ditt.</dd></div>
+        <div><dt>Veien tilbake</dt><dd>Hva som gjør deg trygg igjen: trygghetspunktet ditt.</dd></div>
         <div><dt>For 2027</dt><dd>Én grense, én øvelse på fem minutter og én setning å si til deg selv.</dd></div>
       </dl>
     </div>
-    <div><div class="fig-card"><svg class="ennea" viewBox="0 0 240 240" role="img" aria-label="Enneagrammet med piler mot presspunktene"><defs><marker id="ah0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs><circle class="ring" cx="120" cy="120" r="100"/><line class="base" x1="181.3" y1="60.1" x2="157.2" y2="197.2" marker-end="url(#ah0)"/><line class="base" x1="202.5" y1="96.8" x2="71.7" y2="49.2" marker-end="url(#ah0)"/><line class="base" x1="198.1" y1="155.3" x2="128.5" y2="34.7" marker-end="url(#ah0)"/><line class="base" x1="162.7" y1="199.2" x2="210.0" y2="117.4" marker-end="url(#ah0)"/><line class="base" x1="77.3" y1="199.2" x2="30.0" y2="117.4" marker-end="url(#ah0)"/><line class="base" x1="50.4" y1="170.0" x2="189.6" y2="170.0" marker-end="url(#ah0)"/><line class="base" x1="37.5" y1="96.8" x2="168.3" y2="49.2" marker-end="url(#ah0)"/><line class="base" x1="58.7" y1="60.1" x2="82.8" y2="197.2" marker-end="url(#ah0)"/><line class="base" x1="111.5" y1="34.7" x2="41.9" y2="155.3" marker-end="url(#ah0)"/><g class="dot"><circle cx="184.3" cy="43.4" r="14"/><text x="184.3" y="48.4" text-anchor="middle">1</text></g><g class="dot"><circle cx="218.5" cy="102.6" r="14"/><text x="218.5" y="107.6" text-anchor="middle">2</text></g><g class="dot"><circle cx="206.6" cy="170.0" r="14"/><text x="206.6" y="175.0" text-anchor="middle">3</text></g><g class="dot"><circle cx="154.2" cy="214.0" r="14"/><text x="154.2" y="219.0" text-anchor="middle">4</text></g><g class="dot"><circle cx="85.8" cy="214.0" r="14"/><text x="85.8" y="219.0" text-anchor="middle">5</text></g><g class="dot"><circle cx="33.4" cy="170.0" r="14"/><text x="33.4" y="175.0" text-anchor="middle">6</text></g><g class="dot"><circle cx="21.5" cy="102.6" r="14"/><text x="21.5" y="107.6" text-anchor="middle">7</text></g><g class="dot"><circle cx="55.7" cy="43.4" r="14"/><text x="55.7" y="48.4" text-anchor="middle">8</text></g><g class="dot"><circle cx="120.0" cy="20.0" r="14"/><text x="120.0" y="25.0" text-anchor="middle">9</text></g></svg></div>
-    <p class="fig-cap">Pilene viser hvor hver type går når presset øker. Motsatt vei er veien tilbake.</p></div>
   </div>
-</div></section>
-
-<section class="lp-sec">
-  <h2>Timen vår, steg for steg</h2>
-  <ol class="timeline">
-    <li><time>12.00</time><div><b>Velkommen</b><span>Vi lander sammen, og jeg viser hvordan du leser kartet.</span></div></li>
-    <li><time>12.10</time><div><b>Alle ni typene</b><span>Hode, hjerte og mage: hva hver type gjør i januar, og hva som hjelper.</span></div></li>
-    <li><time>12.30</time><div><b>Coaching direkte</b><span>Jeg coacher to av dere, med kamera på. Bare to plasser.</span></div></li>
-    <li><time>12.45</time><div><b>En kort meditasjon</b><span>Noen rolige minutter der du kjenner etter hva du trenger for å føle deg trygg.</span></div></li>
-  </ol>
 </section>
 
-<section class="band2"><div class="lp-sec">
-  <div class="lp-two">
-    <figure class="portrait2"><img src="img/maren-lenestol.jpg" alt="Maren Kvalvaag-Toven sitter i en blå lenestol" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;object-position:50% 30%"></figure>
+<section class="ny-sec">
+  <div class="ny-wrap">
+    <h2>Timen vår</h2>
+    <ol class="ny-time">
+      <li><time>12.00</time><div><h3>Velkommen</h3><p>Vi lander sammen, og jeg viser hvordan du leser kartet.</p></div></li>
+      <li><time>12.10</time><div><h3>Alle ni typene</h3><p>Hode, hjerte og mage: hva hver type gjør i januar, og hva som hjelper.</p></div></li>
+      <li><time>12.30</time><div><h3>Coaching direkte</h3><p>Jeg coacher to av dere, med kamera på.</p></div></li>
+      <li><time>12.45</time><div><h3>En kort meditasjon</h3><p>Rolige minutter der du kjenner etter hva du trenger for å føle deg trygg.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="ny-sec ny-letter">
+  <div class="ny-wrap ny-split">
+    <img src="img/maren-lenestol.jpg" alt="Maren Kvalvaag-Toven i en blå lenestol" loading="lazy" width="800" height="1000">
     <div>
       <h2>Fra meg til deg</h2>
       <p>Du har allerede gjort en stor jobb. Du har sett mønstrene dine, og du vet hvorfor du reagerer som du gjør.</p>
       <p>Men å vite det er én ting. Å se det midt i en travel januaruke er noe annet. Det er det kartet skal hjelpe deg med, og jeg gleder meg til å gå gjennom det sammen med deg.</p>
-      <p style="font:500 italic 1.4rem var(--serif);color:var(--navy)">Klem fra Maren</p>
-      <a class="btn" href="#f">Ja, send meg kartet</a>
-      <p class="after-cta">Tirsdag 12. januar kl. 12 på Zoom. Gratis.</p>
+      <p class="sig">Klem fra Maren</p>
+      <a class="ny-btn" href="#f">Send meg kartet</a>
     </div>
   </div>
-</div></section>
+</section>
 </main>
 <footer>Det lille pusterommet · Utkast til gjennomlesning</footer>
 <script>
 (function(){
-  var cd=document.getElementById('cd'),T=Date.parse('2027-01-12T12:00:00+01:00');
+  var T=Date.parse('2027-01-12T12:00:00+01:00'),d=document.getElementById('cd-d'),h=document.getElementById('cd-h2'),m=document.getElementById('cd-m');
+  function two(n){return n<10?'0'+n:''+n}
   function tick(){
-    var ms=T-Date.now();
-    if(ms<=0){cd.textContent=ms>-36e5?'Vi er i gang nå.':'Samlingen er ferdig. Takk for at du var med!';return}
-    var d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
-    cd.textContent='Vi starter om '+(d?d+(d==1?' dag ':' dager ')+h+(h==1?' time':' timer'):h+(h==1?' time ':' timer ')+m+' min')+'.';
+    var ms=Math.max(0,T-Date.now());
+    d.textContent=Math.floor(ms/864e5);h.textContent=two(Math.floor(ms%864e5/36e5));m.textContent=two(Math.floor(ms%36e5/6e4));
   }
-  tick();setInterval(tick,6e4);
-  var f=document.getElementById('f');
+  tick();setInterval(tick,3e4);
+  var f=document.getElementById('f'),sms=document.getElementById('sms'),tw=document.getElementById('tel-wrap');
+  sms.addEventListener('change',function(){tw.hidden=!sms.checked;sms.setAttribute('aria-expanded',sms.checked);if(sms.checked)f.tel.focus()});
   function bad(id,msg){var i=document.getElementById(id),e=document.getElementById(id+'-e');i.setAttribute('aria-invalid',msg?'true':'false');e.textContent=msg||'';return !!msg}
-  f.addEventListener('submit',function(ev){
-    ev.preventDefault();
-    var fn=f.fn.value.trim(),em=f.em.value.trim(),tel=f.tel.value.replace(/\s/g,''),sms=f.sms.checked;
+  ['fn','em','tel'].forEach(function(id){document.getElementById(id).addEventListener('blur',function(){if(this.getAttribute('aria-invalid')==='true')check()})});
+  function check(){
+    var fn=f.fn.value.trim(),em=f.em.value.trim(),tel=f.tel.value.replace(/\s/g,'');
     var x=bad('fn',fn?'':'Skriv fornavnet ditt.');
     x=bad('em',/^\S+@\S+\.\S+$/.test(em)?'':'Skriv en gyldig e-postadresse.')||x;
-    x=bad('tel',sms&&!/^\+?\d{8,12}$/.test(tel)?'Skriv mobilnummeret ditt for å få SMS.':'')||x;
-    if(x){f.querySelector('[aria-invalid="true"]').focus();return}
-    f.querySelector('button').disabled=true;f.querySelector('button').textContent='Sender …';
-    location.href='takk.html?fn='+encodeURIComponent(fn);
+    x=bad('tel',sms.checked&&!/^\+?\d{8,12}$/.test(tel)?'Skriv mobilnummeret ditt, så får du SMS.':'')||x;
+    return x;
+  }
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    if(check()){f.querySelector('[aria-invalid="true"]').focus();return}
+    var b=f.querySelector('button');b.disabled=true;b.textContent='Sender …';
+    location.href='takk.html?fn='+encodeURIComponent(f.fn.value.trim());
   });
 })();
 </script>
