@@ -26,7 +26,7 @@
 .ny h1{font-size:clamp(2.9rem,7.2vw,4.9rem);line-height:1}
 .ny h1 .t{white-space:nowrap}
 .ny h1 span{display:block}
-.ny h1 span+span{font-style:italic;font-weight:500;color:var(--ny-gold-t)}
+
 .ny-lead{font-size:1.15rem;line-height:1.6;margin-top:var(--s4);color:var(--ny-text)}
 .ny-when{margin-top:var(--s2);color:var(--ny-muted)}
 .ny-when b{color:var(--ny-ink)}
@@ -108,3 +108,5 @@
 @media(prefers-reduced-motion:reduce){.ny *{transition:none!important}}
 .ny .field .opt{font-weight:400;color:var(--ny-muted)}
 .ny-form .fine{text-align:center}
+.ny h1 .t{display:block;white-space:nowrap}
+.ny h1 .it{display:block;font-style:italic;font-weight:500;color:var(--ny-gold-t)}
